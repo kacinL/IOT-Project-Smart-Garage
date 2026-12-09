@@ -1,0 +1,4918 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-10-15T03:15:08.054Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "640d8d05cf61f18dc1e9efd6a80447b51e197ffdd5e0c2816dc62a514f956368"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-10-15T03:15:13.025Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "640d8d05cf61f18dc1e9efd6a80447b51e197ffdd5e0c2816dc62a514f956368",
+    "hash": "6319e46e79f32e73cd19f5a91035da200a9f84d364c0a4054707ad359ac0549b"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-10-15T03:15:23.018Z",
+    "event": {
+      "type": "ACCESS_GRANTED",
+      "tagId": "E200-0001-AAAA",
+      "vin": "MHFXX0000TEST0001",
+      "speedKmh": 2,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6319e46e79f32e73cd19f5a91035da200a9f84d364c0a4054707ad359ac0549b",
+    "hash": "53c6cfd75cd7130dd6af77d8c91c4f811ee453b452cb5a0837b50cf9d923c29a"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-10-15T03:15:25.415Z",
+    "event": {
+      "type": "DOOR_STATE",
+      "doorState": "open",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "53c6cfd75cd7130dd6af77d8c91c4f811ee453b452cb5a0837b50cf9d923c29a",
+    "hash": "c0b3c06c18798092697068d49515903d51687d0de1c771cf600db8d396441591"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-10-15T03:15:33.014Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c0b3c06c18798092697068d49515903d51687d0de1c771cf600db8d396441591",
+    "hash": "f455a316264999ec4896fc69dbf4acbe8ebd833441b9f6b6121a949cb6a323cc"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-10-15T03:15:38.013Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f455a316264999ec4896fc69dbf4acbe8ebd833441b9f6b6121a949cb6a323cc",
+    "hash": "946bfa2a25265d7db8963881b0b122c8922735267885b44a07b01a0ae48cfd5e"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-10-15T03:15:47.456Z",
+    "event": {
+      "type": "ACCESS_GRANTED",
+      "tagId": "E200-0001-AAAA",
+      "vin": "MHFXX0000TEST0001",
+      "speedKmh": 3,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "946bfa2a25265d7db8963881b0b122c8922735267885b44a07b01a0ae48cfd5e",
+    "hash": "483a667ed95816005991df25f3abfae14ef583aee4799eb6850207914e358293"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-10-15T03:15:49.819Z",
+    "event": {
+      "type": "DOOR_STATE",
+      "doorState": "open",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "483a667ed95816005991df25f3abfae14ef583aee4799eb6850207914e358293",
+    "hash": "40dc581ade00b5f641527c1b08ecdc325f505cc8fb3fd9c5418ba0a338c466d4"
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-10-15T03:16:38.024Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "40dc581ade00b5f641527c1b08ecdc325f505cc8fb3fd9c5418ba0a338c466d4",
+    "hash": "94959cd0fca4613a111475282293d3a2cbf014aebdc0b8d4b093bae4f0aa3153"
+  },
+  {
+    "index": 9,
+    "timestamp": "2026-10-15T03:16:52.462Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "94959cd0fca4613a111475282293d3a2cbf014aebdc0b8d4b093bae4f0aa3153",
+    "hash": "64448483cafdfe7a70f632daf978e946186ddf9a0119dbbffa8bf6af4203e96b"
+  },
+  {
+    "index": 10,
+    "timestamp": "2026-10-15T03:17:03.032Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "64448483cafdfe7a70f632daf978e946186ddf9a0119dbbffa8bf6af4203e96b",
+    "hash": "cc10db00e9de6a96038f37f090d91bdd66e1328a2b9cb654e43c8420c8d66631"
+  },
+  {
+    "index": 11,
+    "timestamp": "2026-10-15T03:17:07.467Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "cc10db00e9de6a96038f37f090d91bdd66e1328a2b9cb654e43c8420c8d66631",
+    "hash": "014ff1e38792c686785d347f5ddb27e9787d27bd4fa2e97293a944c66ae5d6d2"
+  },
+  {
+    "index": 12,
+    "timestamp": "2026-10-15T03:17:12.466Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "014ff1e38792c686785d347f5ddb27e9787d27bd4fa2e97293a944c66ae5d6d2",
+    "hash": "ea08d12dac0dd680b9d63836dd5224884ecf2c44f2ed0f5c676ddc3ab04ba76f"
+  },
+  {
+    "index": 13,
+    "timestamp": "2026-10-15T03:17:13.041Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ea08d12dac0dd680b9d63836dd5224884ecf2c44f2ed0f5c676ddc3ab04ba76f",
+    "hash": "77820ebffa5a115d31201a346370aa197ef6cd7f65a1e16097b84ed3cc5046a0"
+  },
+  {
+    "index": 14,
+    "timestamp": "2026-10-15T03:17:22.472Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 15,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "77820ebffa5a115d31201a346370aa197ef6cd7f65a1e16097b84ed3cc5046a0",
+    "hash": "c8e3fb5384d9e921c441bb7d957348262be03427b1d118ea81bef52c00650f46"
+  },
+  {
+    "index": 15,
+    "timestamp": "2026-10-15T03:17:23.071Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c8e3fb5384d9e921c441bb7d957348262be03427b1d118ea81bef52c00650f46",
+    "hash": "0fe6c341c286cbb6fedb26c502e33e8fb9ebeb98917ab2cadefd23d9a8745558"
+  },
+  {
+    "index": 16,
+    "timestamp": "2026-10-15T03:17:33.052Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0fe6c341c286cbb6fedb26c502e33e8fb9ebeb98917ab2cadefd23d9a8745558",
+    "hash": "db4a55b7f5658f92f4acfb8a25a62b8af3e72cbb3052baa3e4f573b5f08df2dc"
+  },
+  {
+    "index": 17,
+    "timestamp": "2026-10-15T03:17:53.077Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "db4a55b7f5658f92f4acfb8a25a62b8af3e72cbb3052baa3e4f573b5f08df2dc",
+    "hash": "0e2677225a5648549b84352f5b585dc5771be482249bc79b545ff150e51de482"
+  },
+  {
+    "index": 18,
+    "timestamp": "2026-10-15T03:18:23.049Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0e2677225a5648549b84352f5b585dc5771be482249bc79b545ff150e51de482",
+    "hash": "77ae1b6a0ae3204771b3a754224e1039c3650ef7e6bb56d8ad573c59c3c1ae04"
+  },
+  {
+    "index": 19,
+    "timestamp": "2026-10-15T03:18:32.506Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 8,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "77ae1b6a0ae3204771b3a754224e1039c3650ef7e6bb56d8ad573c59c3c1ae04",
+    "hash": "e4a21d82e097f94f69281c049ff4368b87c7dc4056dcdef1acbdc9112b28acfe"
+  },
+  {
+    "index": 20,
+    "timestamp": "2026-10-15T03:18:47.493Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 21,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e4a21d82e097f94f69281c049ff4368b87c7dc4056dcdef1acbdc9112b28acfe",
+    "hash": "e3c5f225d65516ee9512828f714df4d68db44e6ff39a13e7d6de240ab7ff647d"
+  },
+  {
+    "index": 21,
+    "timestamp": "2026-10-15T03:18:58.058Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 19,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e3c5f225d65516ee9512828f714df4d68db44e6ff39a13e7d6de240ab7ff647d",
+    "hash": "d6a8cc8375bcfa6448b17edcb8528f69dee2e878d7930d40266c2f8a45b97a99"
+  },
+  {
+    "index": 22,
+    "timestamp": "2026-10-15T03:19:07.521Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d6a8cc8375bcfa6448b17edcb8528f69dee2e878d7930d40266c2f8a45b97a99",
+    "hash": "05e3facdaa24c1710fb9ea1de124dd4e98b6e9d769bcaa4c1ea02306999c4ce1"
+  },
+  {
+    "index": 23,
+    "timestamp": "2026-10-15T03:19:23.088Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "05e3facdaa24c1710fb9ea1de124dd4e98b6e9d769bcaa4c1ea02306999c4ce1",
+    "hash": "7be4f26c9b936a92868b2bf73b1b2e56da01bea3d0cde32e3500ca422d47ee7e"
+  },
+  {
+    "index": 24,
+    "timestamp": "2026-10-15T03:19:27.501Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7be4f26c9b936a92868b2bf73b1b2e56da01bea3d0cde32e3500ca422d47ee7e",
+    "hash": "2dbe19a750aa6ad1cf83be61a8ad6aeb5bbab4f8f1e078c0888edef1c01955c9"
+  },
+  {
+    "index": 25,
+    "timestamp": "2026-10-15T03:19:33.086Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 15,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2dbe19a750aa6ad1cf83be61a8ad6aeb5bbab4f8f1e078c0888edef1c01955c9",
+    "hash": "75106f08e9c922e38d1cec1a75519ef373f29fd0f5c2fdf779dec9dface64e33"
+  },
+  {
+    "index": 26,
+    "timestamp": "2026-10-15T03:20:02.517Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 10,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "75106f08e9c922e38d1cec1a75519ef373f29fd0f5c2fdf779dec9dface64e33",
+    "hash": "b80bd10d445901be5190ab3c4ad01c038059e1c5e7ad6c93d194c428304809d7"
+  },
+  {
+    "index": 27,
+    "timestamp": "2026-10-15T03:20:03.066Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b80bd10d445901be5190ab3c4ad01c038059e1c5e7ad6c93d194c428304809d7",
+    "hash": "a6d477aa2f08af2876446807f837b0471611047509f19b37091428ad6c1d748d"
+  },
+  {
+    "index": 28,
+    "timestamp": "2026-10-15T03:20:07.541Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 7,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a6d477aa2f08af2876446807f837b0471611047509f19b37091428ad6c1d748d",
+    "hash": "1918fac35d85a065ae6f125e0b212c526c7e2cb2ee1c702cfa56b2870fbdf771"
+  },
+  {
+    "index": 29,
+    "timestamp": "2026-10-15T03:20:08.074Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 27,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1918fac35d85a065ae6f125e0b212c526c7e2cb2ee1c702cfa56b2870fbdf771",
+    "hash": "0c0fce8de41353313f9fb8afd6aa2088efbdaec18805fffa072951f99f83a910"
+  },
+  {
+    "index": 30,
+    "timestamp": "2026-10-15T03:21:13.098Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 28,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0c0fce8de41353313f9fb8afd6aa2088efbdaec18805fffa072951f99f83a910",
+    "hash": "3b8c7880beaae2a322b5a7431b804f6c5278190c35d0eb426bb261511f4bc7fb"
+  },
+  {
+    "index": 31,
+    "timestamp": "2026-10-15T03:21:18.084Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 28,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3b8c7880beaae2a322b5a7431b804f6c5278190c35d0eb426bb261511f4bc7fb",
+    "hash": "589648344a122591e368d30e849c847686942b3144c27b8d3c7f22903521c9b4"
+  },
+  {
+    "index": 32,
+    "timestamp": "2026-10-15T03:21:23.126Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "589648344a122591e368d30e849c847686942b3144c27b8d3c7f22903521c9b4",
+    "hash": "34fff8e23c0395ea71b1bd54373d9d83c04345d9647c7e66cf2146fe39b330df"
+  },
+  {
+    "index": 33,
+    "timestamp": "2026-10-15T03:21:33.177Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 27,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "34fff8e23c0395ea71b1bd54373d9d83c04345d9647c7e66cf2146fe39b330df",
+    "hash": "e6bbc5ccabc32a9d22ad922f59d8840bd4cf6811cdfc2b59cc26580cc0a0f8a6"
+  },
+  {
+    "index": 34,
+    "timestamp": "2026-10-22T02:12:24.597Z",
+    "event": {
+      "type": "ACCESS_GRANTED",
+      "tagId": "E200-0001-AAAA",
+      "vin": "MHFXX0000TEST0001",
+      "speedKmh": 0,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e6bbc5ccabc32a9d22ad922f59d8840bd4cf6811cdfc2b59cc26580cc0a0f8a6",
+    "hash": "5a8a2f931c2773c3410c8bc36f7ff2fe258636b149cf45bdf5921f040eed906f"
+  },
+  {
+    "index": 35,
+    "timestamp": "2026-10-22T02:16:38.469Z",
+    "event": {
+      "type": "ACCESS_GRANTED",
+      "tagId": "E200-0001-AAAA",
+      "vin": "MHFXX0000TEST0001",
+      "speedKmh": 3,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5a8a2f931c2773c3410c8bc36f7ff2fe258636b149cf45bdf5921f040eed906f",
+    "hash": "633959501c9461161a2a1bb6f57a99d8f6178809aadb4a27787830d5f4e2495a"
+  },
+  {
+    "index": 36,
+    "timestamp": "2026-10-22T02:16:38.785Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 25,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "633959501c9461161a2a1bb6f57a99d8f6178809aadb4a27787830d5f4e2495a",
+    "hash": "25e4d56bcf223d4b643903d5f96bda1de2080661c071bd3eeeed776184720f15"
+  },
+  {
+    "index": 37,
+    "timestamp": "2026-10-22T02:16:41.021Z",
+    "event": {
+      "type": "DOOR_STATE",
+      "doorState": "open",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "25e4d56bcf223d4b643903d5f96bda1de2080661c071bd3eeeed776184720f15",
+    "hash": "db87253b3c21da54c903ead0b43ebb69b9fc07b86ec46e94eb0fb74877fd3951"
+  },
+  {
+    "index": 38,
+    "timestamp": "2026-10-22T02:16:48.544Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "db87253b3c21da54c903ead0b43ebb69b9fc07b86ec46e94eb0fb74877fd3951",
+    "hash": "33c50d6081c628ccc9700df1a97d801bdf552141b5d77e834c132df9bc281d7f"
+  },
+  {
+    "index": 39,
+    "timestamp": "2026-10-22T02:16:53.540Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "33c50d6081c628ccc9700df1a97d801bdf552141b5d77e834c132df9bc281d7f",
+    "hash": "3de0a77297aa4be10c854ba1e9ce714feee05aefb56f86b19772119b2a1c0691"
+  },
+  {
+    "index": 40,
+    "timestamp": "2026-10-22T02:17:23.526Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 17,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3de0a77297aa4be10c854ba1e9ce714feee05aefb56f86b19772119b2a1c0691",
+    "hash": "fe5aabb166cfef2c8b44c77086aa01a16953b3a854d0875286fe10df93468068"
+  },
+  {
+    "index": 41,
+    "timestamp": "2026-10-22T02:17:48.520Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fe5aabb166cfef2c8b44c77086aa01a16953b3a854d0875286fe10df93468068",
+    "hash": "815f7ab9013cba5c54c4082b8179f4a560b49f1059dd433820007290a27d1284"
+  },
+  {
+    "index": 42,
+    "timestamp": "2026-10-22T02:19:23.533Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 24,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "815f7ab9013cba5c54c4082b8179f4a560b49f1059dd433820007290a27d1284",
+    "hash": "ab2a360aed64f7dfd494c0ccf32390545dfed419df0ddc8d200af7600444d00e"
+  },
+  {
+    "index": 43,
+    "timestamp": "2026-10-22T02:19:38.753Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 7,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ab2a360aed64f7dfd494c0ccf32390545dfed419df0ddc8d200af7600444d00e",
+    "hash": "f30798dfd4f24341a955fdf2e552325aec8034ab56ebdd4bff2a024bc00c545e"
+  },
+  {
+    "index": 44,
+    "timestamp": "2026-10-22T02:19:48.646Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f30798dfd4f24341a955fdf2e552325aec8034ab56ebdd4bff2a024bc00c545e",
+    "hash": "9ad97d1bdb673efa03415da144cb09f6aee55251d664a7fcea745d08b3de1b81"
+  },
+  {
+    "index": 45,
+    "timestamp": "2026-10-22T02:20:09.536Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9ad97d1bdb673efa03415da144cb09f6aee55251d664a7fcea745d08b3de1b81",
+    "hash": "fd0499e8fd96e0726af2c4b580c612917599dd0ca3b0d260a0a5ea7910d3e938"
+  },
+  {
+    "index": 46,
+    "timestamp": "2026-10-22T02:20:33.585Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fd0499e8fd96e0726af2c4b580c612917599dd0ca3b0d260a0a5ea7910d3e938",
+    "hash": "2a362330c08e88c4aecdc5951ad42cc45bb5adca39b016a0d34546ba754bc098"
+  },
+  {
+    "index": 47,
+    "timestamp": "2026-10-22T02:20:53.579Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2a362330c08e88c4aecdc5951ad42cc45bb5adca39b016a0d34546ba754bc098",
+    "hash": "a0d710d4bc00583ff66e143673162a5455bc6bb429d0e961435b7b6d7fc3303e"
+  },
+  {
+    "index": 48,
+    "timestamp": "2026-10-22T02:21:03.709Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a0d710d4bc00583ff66e143673162a5455bc6bb429d0e961435b7b6d7fc3303e",
+    "hash": "85d2e7a55350059e104d73348804ae6d47f04177ec3791ab716846e6c5182b68"
+  },
+  {
+    "index": 49,
+    "timestamp": "2026-10-22T02:21:44.932Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "85d2e7a55350059e104d73348804ae6d47f04177ec3791ab716846e6c5182b68",
+    "hash": "db43328503446529be34e3122a6b3118e35c3c8537e9df3464a4cc70319fbb61"
+  },
+  {
+    "index": 50,
+    "timestamp": "2026-10-22T02:21:49.608Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "db43328503446529be34e3122a6b3118e35c3c8537e9df3464a4cc70319fbb61",
+    "hash": "1c587d3ec400d983ed313bf599cd24416bd5b54748c12f906cd3a66f18fbcdee"
+  },
+  {
+    "index": 51,
+    "timestamp": "2026-10-22T02:22:13.745Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1c587d3ec400d983ed313bf599cd24416bd5b54748c12f906cd3a66f18fbcdee",
+    "hash": "e98e0d1520a8ce1f1432631ce7957353b04ec216f08446e5a8332097b9a2690a"
+  },
+  {
+    "index": 52,
+    "timestamp": "2026-10-22T02:22:23.964Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e98e0d1520a8ce1f1432631ce7957353b04ec216f08446e5a8332097b9a2690a",
+    "hash": "fe925bc48d8a78a25ba0de7147e57145a60ed247eb75c62f60f18866f858661a"
+  },
+  {
+    "index": 53,
+    "timestamp": "2026-10-22T02:23:39.063Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 13,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fe925bc48d8a78a25ba0de7147e57145a60ed247eb75c62f60f18866f858661a",
+    "hash": "894fb160be20e3a1f414b745cc18acb15643a9a64f83a71536d5c5f1d1e66f2e"
+  },
+  {
+    "index": 54,
+    "timestamp": "2026-10-22T02:23:43.623Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 9,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "894fb160be20e3a1f414b745cc18acb15643a9a64f83a71536d5c5f1d1e66f2e",
+    "hash": "14f8ffc6d97deef983fcc48888f1db85e02fe434932b5834eab012170fb6cd79"
+  },
+  {
+    "index": 55,
+    "timestamp": "2026-10-22T02:23:53.595Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "14f8ffc6d97deef983fcc48888f1db85e02fe434932b5834eab012170fb6cd79",
+    "hash": "b740f516a6e5696bad835fe802d91e6cc6bdb432795c02b492a17eb658ca604b"
+  },
+  {
+    "index": 56,
+    "timestamp": "2026-10-22T02:24:08.639Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 17,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b740f516a6e5696bad835fe802d91e6cc6bdb432795c02b492a17eb658ca604b",
+    "hash": "a08afd2e4d13c6681e6c26541a01746b45b9d6508317bac8ae971af60e24e68b"
+  },
+  {
+    "index": 57,
+    "timestamp": "2026-10-22T02:24:38.637Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a08afd2e4d13c6681e6c26541a01746b45b9d6508317bac8ae971af60e24e68b",
+    "hash": "8ac711a54bd6f587acdac68c34bf7a3e74df09573e9e6e6f3ad2433d3bd0f153"
+  },
+  {
+    "index": 58,
+    "timestamp": "2026-10-22T02:25:13.671Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8ac711a54bd6f587acdac68c34bf7a3e74df09573e9e6e6f3ad2433d3bd0f153",
+    "hash": "0687893b8cd0695e060cdbfc187140498c41e57fab0c4da3690b50697b1042f6"
+  },
+  {
+    "index": 59,
+    "timestamp": "2026-10-22T02:25:43.634Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0687893b8cd0695e060cdbfc187140498c41e57fab0c4da3690b50697b1042f6",
+    "hash": "022936c591086ac41e857fe40a18f4bdbeb756dad31502907736ff1050ebc898"
+  },
+  {
+    "index": 60,
+    "timestamp": "2026-10-22T02:26:08.615Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "022936c591086ac41e857fe40a18f4bdbeb756dad31502907736ff1050ebc898",
+    "hash": "71df6cf182814d6fcebaa0b194f5d25fffcb9e1ab09b9223af137755fb921b97"
+  },
+  {
+    "index": 61,
+    "timestamp": "2026-10-22T02:26:28.612Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "71df6cf182814d6fcebaa0b194f5d25fffcb9e1ab09b9223af137755fb921b97",
+    "hash": "af08f4c06a5946f355f1649994269936245876a159f2a62a227c62d8d546bef1"
+  },
+  {
+    "index": 62,
+    "timestamp": "2026-10-22T02:27:18.668Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "af08f4c06a5946f355f1649994269936245876a159f2a62a227c62d8d546bef1",
+    "hash": "a7f6a1a12fd4633bad2d93ab517fc31d4dd1eba2fdabb39170efd582fda64db3"
+  },
+  {
+    "index": 63,
+    "timestamp": "2026-10-22T02:27:28.616Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a7f6a1a12fd4633bad2d93ab517fc31d4dd1eba2fdabb39170efd582fda64db3",
+    "hash": "544b9caf686efd9bbee5aa81d55c4a4c272d4fb45e7ad4765ccbc408249f6ffc"
+  },
+  {
+    "index": 64,
+    "timestamp": "2026-10-22T02:27:33.611Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "544b9caf686efd9bbee5aa81d55c4a4c272d4fb45e7ad4765ccbc408249f6ffc",
+    "hash": "cf4b471d848ce740a73211bb2b273de422e308fa9ea9f227fcbe12fc4196e973"
+  },
+  {
+    "index": 65,
+    "timestamp": "2026-10-22T02:27:38.625Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "cf4b471d848ce740a73211bb2b273de422e308fa9ea9f227fcbe12fc4196e973",
+    "hash": "7b6ec006cd6ff39edc88a7bab1814039d40b25f2eab0fa503067979b3df57f70"
+  },
+  {
+    "index": 66,
+    "timestamp": "2026-10-22T02:27:53.615Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7b6ec006cd6ff39edc88a7bab1814039d40b25f2eab0fa503067979b3df57f70",
+    "hash": "f7991c5ef8dbbdbafeaf50c775e366de69b49ef49b60f0f2d9bd747f521c9bd9"
+  },
+  {
+    "index": 67,
+    "timestamp": "2026-10-22T02:27:58.934Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f7991c5ef8dbbdbafeaf50c775e366de69b49ef49b60f0f2d9bd747f521c9bd9",
+    "hash": "eac322ac9e1dc81e99b61a1f6bb5d311ea118b5bdb356d67b7b1ccde52830b44"
+  },
+  {
+    "index": 68,
+    "timestamp": "2026-10-22T02:28:13.671Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 12,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "eac322ac9e1dc81e99b61a1f6bb5d311ea118b5bdb356d67b7b1ccde52830b44",
+    "hash": "08951e796c7b326ef22ff0088589cc7227895dd54dd3d0c245b33bfaabea8c09"
+  },
+  {
+    "index": 69,
+    "timestamp": "2026-10-22T02:28:23.622Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "08951e796c7b326ef22ff0088589cc7227895dd54dd3d0c245b33bfaabea8c09",
+    "hash": "7593238861322030839bdb5dd12c4e51f0fd92d8747c5e6ed8604f50539bf32e"
+  },
+  {
+    "index": 70,
+    "timestamp": "2026-10-22T02:28:38.637Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7593238861322030839bdb5dd12c4e51f0fd92d8747c5e6ed8604f50539bf32e",
+    "hash": "7ba4d3612a550cb89b0dcc76cc0852ff59b1e7392b2ee7a22ababd2fa56f7906"
+  },
+  {
+    "index": 71,
+    "timestamp": "2026-10-22T02:29:13.655Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7ba4d3612a550cb89b0dcc76cc0852ff59b1e7392b2ee7a22ababd2fa56f7906",
+    "hash": "2418508952e97e76cd9e609a02febabe0c7c1242bb4d261b34b8b1f71c42f560"
+  },
+  {
+    "index": 72,
+    "timestamp": "2026-10-22T02:29:33.654Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2418508952e97e76cd9e609a02febabe0c7c1242bb4d261b34b8b1f71c42f560",
+    "hash": "97beb9f9d69a64a359ede672efc5e6a984a09ebeccc39e1c22bba999fe6c116c"
+  },
+  {
+    "index": 73,
+    "timestamp": "2026-10-22T02:29:38.744Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "97beb9f9d69a64a359ede672efc5e6a984a09ebeccc39e1c22bba999fe6c116c",
+    "hash": "c75ed4ee6403974383d716637fe482370e5fe3aecbbbca52aa56626dec2cd359"
+  },
+  {
+    "index": 74,
+    "timestamp": "2026-10-22T02:29:43.669Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c75ed4ee6403974383d716637fe482370e5fe3aecbbbca52aa56626dec2cd359",
+    "hash": "a479ef65df5e5501a3c2809fcc5d73cc7c6d530ff6a73cea2bba3633b5e9ee72"
+  },
+  {
+    "index": 75,
+    "timestamp": "2026-10-22T02:29:53.699Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a479ef65df5e5501a3c2809fcc5d73cc7c6d530ff6a73cea2bba3633b5e9ee72",
+    "hash": "02c19d18cbebd30bf9769f6775f91a3d5c0dda610404eebfc5b79eb83f502141"
+  },
+  {
+    "index": 76,
+    "timestamp": "2026-10-22T02:30:08.849Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "02c19d18cbebd30bf9769f6775f91a3d5c0dda610404eebfc5b79eb83f502141",
+    "hash": "7c03a6ca7554adcfad2835601b1abf1c84a6b541ca1546e1a1bcbeaca50ff2e7"
+  },
+  {
+    "index": 77,
+    "timestamp": "2026-10-22T02:30:33.680Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7c03a6ca7554adcfad2835601b1abf1c84a6b541ca1546e1a1bcbeaca50ff2e7",
+    "hash": "87245b8c1fba6531b3527d3ad6559f72eee2125d5424c80589e42f7e38433fe9"
+  },
+  {
+    "index": 78,
+    "timestamp": "2026-10-22T02:30:38.905Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "87245b8c1fba6531b3527d3ad6559f72eee2125d5424c80589e42f7e38433fe9",
+    "hash": "4e3959e907787c015369846c06361ad14c53190dfd0f08e6910b379e056eed06"
+  },
+  {
+    "index": 79,
+    "timestamp": "2026-10-22T02:30:53.712Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4e3959e907787c015369846c06361ad14c53190dfd0f08e6910b379e056eed06",
+    "hash": "c1b74e880093f8d72b2e6846611f8423820bcfede3d92198f17d3a323fb134e7"
+  },
+  {
+    "index": 80,
+    "timestamp": "2026-10-22T02:32:23.724Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c1b74e880093f8d72b2e6846611f8423820bcfede3d92198f17d3a323fb134e7",
+    "hash": "2546833925dc6e3d57f8b96cc554e6054a085b22d5ed05117ef2f1b25212cee0"
+  },
+  {
+    "index": 81,
+    "timestamp": "2026-10-22T02:32:33.795Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2546833925dc6e3d57f8b96cc554e6054a085b22d5ed05117ef2f1b25212cee0",
+    "hash": "8fb2c4aaa043eb9d9e969c5dfafc6db0b64ae1e4581cb6480370ccff4fe8dfec"
+  },
+  {
+    "index": 82,
+    "timestamp": "2026-10-22T02:47:43.545Z",
+    "event": {
+      "type": "ACCESS_GRANTED",
+      "tagId": "E200-0001-AAAA",
+      "vin": "MHFXX0000TEST0001",
+      "speedKmh": 0,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8fb2c4aaa043eb9d9e969c5dfafc6db0b64ae1e4581cb6480370ccff4fe8dfec",
+    "hash": "c2fe5c226376b559551e9648200f67e0668e04bb9ed26cacfcd29b0da9f2f883"
+  },
+  {
+    "index": 83,
+    "timestamp": "2026-10-22T02:47:44.459Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c2fe5c226376b559551e9648200f67e0668e04bb9ed26cacfcd29b0da9f2f883",
+    "hash": "0caf363a18358455ab53438c77dc7996585dbb16bb3f436a7799c693cf2d67f1"
+  },
+  {
+    "index": 84,
+    "timestamp": "2026-10-22T02:47:46.513Z",
+    "event": {
+      "type": "DOOR_STATE",
+      "doorState": "open",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0caf363a18358455ab53438c77dc7996585dbb16bb3f436a7799c693cf2d67f1",
+    "hash": "dda5865b3e5dc3855f82918f105d2fa6b09564ce4de9d70304932fde09f0dc75"
+  },
+  {
+    "index": 85,
+    "timestamp": "2026-10-22T02:47:54.186Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 10,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "dda5865b3e5dc3855f82918f105d2fa6b09564ce4de9d70304932fde09f0dc75",
+    "hash": "43d69f55a2517b99a65abeeac3bf699a8e57206d632b561edc71405c54b3cee1"
+  },
+  {
+    "index": 86,
+    "timestamp": "2026-10-22T02:47:57.212Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "43d69f55a2517b99a65abeeac3bf699a8e57206d632b561edc71405c54b3cee1",
+    "hash": "162f60583a6d14e17de24f67c992cda4c19df534045c29af24db98e407aca51e"
+  },
+  {
+    "index": 87,
+    "timestamp": "2026-10-22T02:48:18.476Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "162f60583a6d14e17de24f67c992cda4c19df534045c29af24db98e407aca51e",
+    "hash": "37a23bdf43292c7189bb7a0bb6eda713c1bf5a7de7086428ccd99c8d8f1661eb"
+  },
+  {
+    "index": 88,
+    "timestamp": "2026-10-22T02:48:29.210Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "37a23bdf43292c7189bb7a0bb6eda713c1bf5a7de7086428ccd99c8d8f1661eb",
+    "hash": "28becf89b4d4cb8d46e38869c8f93e967f55ac033e51c5bffde9adcc4f4c2689"
+  },
+  {
+    "index": 89,
+    "timestamp": "2026-10-22T02:48:39.052Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "28becf89b4d4cb8d46e38869c8f93e967f55ac033e51c5bffde9adcc4f4c2689",
+    "hash": "9ae89a6ee2548d192fb7d22fd54065cf4b7e66f8b4fc27ce5df517129abdedd0"
+  },
+  {
+    "index": 90,
+    "timestamp": "2026-10-22T02:48:48.093Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9ae89a6ee2548d192fb7d22fd54065cf4b7e66f8b4fc27ce5df517129abdedd0",
+    "hash": "221595561097472eb7615324d99c9cf8e75ce4be69fd8bfba5128c9eefdf84a9"
+  },
+  {
+    "index": 91,
+    "timestamp": "2026-10-22T02:48:48.357Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "221595561097472eb7615324d99c9cf8e75ce4be69fd8bfba5128c9eefdf84a9",
+    "hash": "b63f0f9b5f79c70267a9d6a39ff284cfe22208819305fc598bb93eca8954e39a"
+  },
+  {
+    "index": 92,
+    "timestamp": "2026-10-22T02:48:48.513Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b63f0f9b5f79c70267a9d6a39ff284cfe22208819305fc598bb93eca8954e39a",
+    "hash": "7c160be8a5cb969232daf8cd6d9b28777d3ae29bc120ae7abc8f5f2318ab93e5"
+  },
+  {
+    "index": 93,
+    "timestamp": "2026-10-22T02:50:58.998Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7c160be8a5cb969232daf8cd6d9b28777d3ae29bc120ae7abc8f5f2318ab93e5",
+    "hash": "1e89a0ab382b62351a9c19717ba0e8c4ff4213d4d8fa0b409129f6f6a4968dea"
+  },
+  {
+    "index": 94,
+    "timestamp": "2026-10-22T02:50:59.002Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1e89a0ab382b62351a9c19717ba0e8c4ff4213d4d8fa0b409129f6f6a4968dea",
+    "hash": "fdaf0c68acb1f7d7635492b4403c227b2a8929d4260578115894cfe330d7d60b"
+  },
+  {
+    "index": 95,
+    "timestamp": "2026-10-22T02:50:59.003Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fdaf0c68acb1f7d7635492b4403c227b2a8929d4260578115894cfe330d7d60b",
+    "hash": "910df149e8610cb3e222a1aae9807893f74895016d7f9d026df8f1c16847ac66"
+  },
+  {
+    "index": 96,
+    "timestamp": "2026-10-22T02:50:59.005Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 16,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "910df149e8610cb3e222a1aae9807893f74895016d7f9d026df8f1c16847ac66",
+    "hash": "d4d7490b87e35830d0650c4e6cc563fddc785150dcd01760575ab2e6e06e85a6"
+  },
+  {
+    "index": 97,
+    "timestamp": "2026-10-22T02:51:11.263Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d4d7490b87e35830d0650c4e6cc563fddc785150dcd01760575ab2e6e06e85a6",
+    "hash": "9178d6ab16091985768ba24ef9d73c0ba4019a9d378f5076f8f4d3148c954537"
+  },
+  {
+    "index": 98,
+    "timestamp": "2026-10-22T02:51:11.265Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9178d6ab16091985768ba24ef9d73c0ba4019a9d378f5076f8f4d3148c954537",
+    "hash": "19396eb572198d144ed8bd5b8c252e598efa335dceb0b193aebc101358c627fe"
+  },
+  {
+    "index": 99,
+    "timestamp": "2026-10-22T02:51:16.696Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 12,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "19396eb572198d144ed8bd5b8c252e598efa335dceb0b193aebc101358c627fe",
+    "hash": "e227e4afd46d69fc4d1a7dfa2e6047426eda00982b7b170b9d6f9e8711bee2dc"
+  },
+  {
+    "index": 100,
+    "timestamp": "2026-10-22T02:51:20.799Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e227e4afd46d69fc4d1a7dfa2e6047426eda00982b7b170b9d6f9e8711bee2dc",
+    "hash": "ee5895375c993821d044177e1ac0584becc8f9c3a3d8d947fe8a391cc46ba7aa"
+  },
+  {
+    "index": 101,
+    "timestamp": "2026-10-22T02:57:42.850Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 19,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ee5895375c993821d044177e1ac0584becc8f9c3a3d8d947fe8a391cc46ba7aa",
+    "hash": "c70688b7b6b3167a8492dfe428d76c197ddb90a659445ecaffe1293d80268396"
+  },
+  {
+    "index": 102,
+    "timestamp": "2026-10-22T02:57:47.645Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c70688b7b6b3167a8492dfe428d76c197ddb90a659445ecaffe1293d80268396",
+    "hash": "cfa9a42f562619a9bb370221f022875673bd07dd96346da80b61b14f6c6ff2a9"
+  },
+  {
+    "index": 103,
+    "timestamp": "2026-10-22T02:57:52.798Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "cfa9a42f562619a9bb370221f022875673bd07dd96346da80b61b14f6c6ff2a9",
+    "hash": "9e17566911dcadc83c230700b47e6b4b3ae112acbac353d4178d7a35d77623c7"
+  },
+  {
+    "index": 104,
+    "timestamp": "2026-10-22T02:57:52.800Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9e17566911dcadc83c230700b47e6b4b3ae112acbac353d4178d7a35d77623c7",
+    "hash": "04258ad83e8e8dc931d8ec2a5a240040c35200535a2413b3343c904a2c571176"
+  },
+  {
+    "index": 105,
+    "timestamp": "2026-10-22T02:58:02.644Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "04258ad83e8e8dc931d8ec2a5a240040c35200535a2413b3343c904a2c571176",
+    "hash": "83430c2e9a1d3a578edcb9cd452ae64a5aa717eeecef077d40f5a55865d6c2dc"
+  },
+  {
+    "index": 106,
+    "timestamp": "2026-10-22T02:58:07.813Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "83430c2e9a1d3a578edcb9cd452ae64a5aa717eeecef077d40f5a55865d6c2dc",
+    "hash": "2d223027795c93d5f4087f9c8bf73788695fb7d2695f0d4bd428274bb3f661ff"
+  },
+  {
+    "index": 107,
+    "timestamp": "2026-10-22T02:58:12.836Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2d223027795c93d5f4087f9c8bf73788695fb7d2695f0d4bd428274bb3f661ff",
+    "hash": "9d1c274b14e85ae8892fb5806a71b506d53a93e232ebb04d06b6b0cac6763af4"
+  },
+  {
+    "index": 108,
+    "timestamp": "2026-10-22T02:58:17.954Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9d1c274b14e85ae8892fb5806a71b506d53a93e232ebb04d06b6b0cac6763af4",
+    "hash": "da5026a89e1c986abaf1f0d6b12ac1adcec863466512756ff33daff8eab8e208"
+  },
+  {
+    "index": 109,
+    "timestamp": "2026-10-22T02:58:22.605Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "da5026a89e1c986abaf1f0d6b12ac1adcec863466512756ff33daff8eab8e208",
+    "hash": "6b7c744e9e8ac6e9a0ceb6302dc1a34c8acc571173daaf8a47f4c84f7d636709"
+  },
+  {
+    "index": 110,
+    "timestamp": "2026-10-22T02:58:27.840Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6b7c744e9e8ac6e9a0ceb6302dc1a34c8acc571173daaf8a47f4c84f7d636709",
+    "hash": "9213e014937c1d7c4f162acd96aea51944d395f4d85ba773043210eb9b09f32f"
+  },
+  {
+    "index": 111,
+    "timestamp": "2026-10-22T02:58:27.842Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9213e014937c1d7c4f162acd96aea51944d395f4d85ba773043210eb9b09f32f",
+    "hash": "65130cc9ac777cd0c365605260b6779d44b54da604ec75dc7d4ac6c2f27f202c"
+  },
+  {
+    "index": 112,
+    "timestamp": "2026-10-22T02:58:32.802Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "65130cc9ac777cd0c365605260b6779d44b54da604ec75dc7d4ac6c2f27f202c",
+    "hash": "9871613831fff2bce58d7d50cf8785a83847f0e0b469cf436593f5c59046342c"
+  },
+  {
+    "index": 113,
+    "timestamp": "2026-10-22T02:58:47.853Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9871613831fff2bce58d7d50cf8785a83847f0e0b469cf436593f5c59046342c",
+    "hash": "8650c2bdd80b516dd5bc72111ecaf765147cd68963d696e0c247c35c854b7fff"
+  },
+  {
+    "index": 114,
+    "timestamp": "2026-10-22T02:58:57.625Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8650c2bdd80b516dd5bc72111ecaf765147cd68963d696e0c247c35c854b7fff",
+    "hash": "31e510d2e1c9e5cc6749118ae4f354df348c76b6b95b0491c3ea878a4c3b87af"
+  },
+  {
+    "index": 115,
+    "timestamp": "2026-10-22T02:58:58.084Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 15,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "31e510d2e1c9e5cc6749118ae4f354df348c76b6b95b0491c3ea878a4c3b87af",
+    "hash": "adf687e3a7529e8ea0624cdd3ce4272577a94f7197f0c2efec7147188afdc8bd"
+  },
+  {
+    "index": 116,
+    "timestamp": "2026-10-22T02:58:58.086Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "adf687e3a7529e8ea0624cdd3ce4272577a94f7197f0c2efec7147188afdc8bd",
+    "hash": "7e9463cdfdbee3be83cbd78caab158837f800a2c8e8b1d20f1c4f652890e5eee"
+  },
+  {
+    "index": 117,
+    "timestamp": "2026-10-22T02:59:02.812Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 21,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7e9463cdfdbee3be83cbd78caab158837f800a2c8e8b1d20f1c4f652890e5eee",
+    "hash": "51f37d2379ac149517be9789f904c4b18ae9c6db0b51cfca20b8cce824188195"
+  },
+  {
+    "index": 118,
+    "timestamp": "2026-10-22T02:59:02.814Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "51f37d2379ac149517be9789f904c4b18ae9c6db0b51cfca20b8cce824188195",
+    "hash": "497820e77514d5e75e9f0b44db6699d80cb9c67c04579de02eb26fa774ed813e"
+  },
+  {
+    "index": 119,
+    "timestamp": "2026-10-22T02:59:07.636Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "497820e77514d5e75e9f0b44db6699d80cb9c67c04579de02eb26fa774ed813e",
+    "hash": "32e0012ba26c9a439089f8f741fe0215295f6f92fc89df07d3b210c1cd1f2edd"
+  },
+  {
+    "index": 120,
+    "timestamp": "2026-10-22T02:59:07.827Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "32e0012ba26c9a439089f8f741fe0215295f6f92fc89df07d3b210c1cd1f2edd",
+    "hash": "cf52f8a03ad12f2d5b43bbf5bdd361ae965d066738d9506efb58a7ac66ad3d06"
+  },
+  {
+    "index": 121,
+    "timestamp": "2026-10-22T02:59:07.828Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "cf52f8a03ad12f2d5b43bbf5bdd361ae965d066738d9506efb58a7ac66ad3d06",
+    "hash": "463161f78ca4b970b6581afbf0fef099628ebb418242f8c0710e879700d135a0"
+  },
+  {
+    "index": 122,
+    "timestamp": "2026-10-22T02:59:18.009Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 13,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "463161f78ca4b970b6581afbf0fef099628ebb418242f8c0710e879700d135a0",
+    "hash": "98b228a9494f17664b5dfdb965bd2391f02c68dafee7840b2dd12703127b35b8"
+  },
+  {
+    "index": 123,
+    "timestamp": "2026-10-22T02:59:22.617Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "98b228a9494f17664b5dfdb965bd2391f02c68dafee7840b2dd12703127b35b8",
+    "hash": "f3490a5a2aae947b7fd83777f906e6d37937e32fbcf954080dcfe1b652cab773"
+  },
+  {
+    "index": 124,
+    "timestamp": "2026-10-22T02:59:22.806Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 20,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f3490a5a2aae947b7fd83777f906e6d37937e32fbcf954080dcfe1b652cab773",
+    "hash": "dc2a4f920f8842d62c3057db8c2853af60f74b2a4559a842ba4d32575e9694cc"
+  },
+  {
+    "index": 125,
+    "timestamp": "2026-10-22T02:59:27.818Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "dc2a4f920f8842d62c3057db8c2853af60f74b2a4559a842ba4d32575e9694cc",
+    "hash": "c18ce6888e198f8695e820b41a0dc764cf7da77a1ff109ffb5fbbcda8a6b9368"
+  },
+  {
+    "index": 126,
+    "timestamp": "2026-10-22T02:59:32.805Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c18ce6888e198f8695e820b41a0dc764cf7da77a1ff109ffb5fbbcda8a6b9368",
+    "hash": "1d0c34cd365191bb38b37a4a6f2ce3edf33c3e61d71635663c3894da5444c6e4"
+  },
+  {
+    "index": 127,
+    "timestamp": "2026-10-22T02:59:37.920Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1d0c34cd365191bb38b37a4a6f2ce3edf33c3e61d71635663c3894da5444c6e4",
+    "hash": "df3cee97a170ef340770b3fde0e7b57709174bc50779d5b81f92774832af4cf0"
+  },
+  {
+    "index": 128,
+    "timestamp": "2026-10-22T02:59:47.786Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "df3cee97a170ef340770b3fde0e7b57709174bc50779d5b81f92774832af4cf0",
+    "hash": "1840520341cfbe3d907cb18e6e8cb4f75fc91856fa366d0355c5accba1e5cc79"
+  },
+  {
+    "index": 129,
+    "timestamp": "2026-10-22T02:59:52.812Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1840520341cfbe3d907cb18e6e8cb4f75fc91856fa366d0355c5accba1e5cc79",
+    "hash": "a58d241bf8848382751f08eaa1feaab2774516c9e19aeb6eb88deeb2cb19dbd4"
+  },
+  {
+    "index": 130,
+    "timestamp": "2026-10-22T03:00:02.810Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a58d241bf8848382751f08eaa1feaab2774516c9e19aeb6eb88deeb2cb19dbd4",
+    "hash": "ed84ed2744932fe1d61a5a5b80f04499bd48fe396c289b18a6aae9afb4ff8076"
+  },
+  {
+    "index": 131,
+    "timestamp": "2026-10-22T03:00:02.812Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ed84ed2744932fe1d61a5a5b80f04499bd48fe396c289b18a6aae9afb4ff8076",
+    "hash": "17eedb5b8eb307b1775ecca59064da357907eb94c182545e17582a7fc86648e0"
+  },
+  {
+    "index": 132,
+    "timestamp": "2026-10-22T03:00:07.625Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "17eedb5b8eb307b1775ecca59064da357907eb94c182545e17582a7fc86648e0",
+    "hash": "b5b288a9bca295a5bef004ae7128f2c09bdd4768bfa73a2a9e6ae6e9a917d902"
+  },
+  {
+    "index": 133,
+    "timestamp": "2026-10-22T03:00:07.825Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b5b288a9bca295a5bef004ae7128f2c09bdd4768bfa73a2a9e6ae6e9a917d902",
+    "hash": "e593e6db628a23f625415cd6463f0cdf7ba4d452c22c311cadf7a1047f84bc10"
+  },
+  {
+    "index": 134,
+    "timestamp": "2026-10-22T03:00:07.828Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e593e6db628a23f625415cd6463f0cdf7ba4d452c22c311cadf7a1047f84bc10",
+    "hash": "e12efcb772a5e36e4efba457cefe7505c8e627b5dc8f465667e583ea9d142a3a"
+  },
+  {
+    "index": 135,
+    "timestamp": "2026-10-22T03:00:07.829Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e12efcb772a5e36e4efba457cefe7505c8e627b5dc8f465667e583ea9d142a3a",
+    "hash": "4d90e0ffeedc98c2a13ce3f864ecab679d4550d309effc44bdcd23609ad9a7f3"
+  },
+  {
+    "index": 136,
+    "timestamp": "2026-10-22T03:00:22.814Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4d90e0ffeedc98c2a13ce3f864ecab679d4550d309effc44bdcd23609ad9a7f3",
+    "hash": "afc41f32050584ed07b624ebc9e8c5d077c96ba8950acc636cbded8677b962ac"
+  },
+  {
+    "index": 137,
+    "timestamp": "2026-10-22T03:00:27.933Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "afc41f32050584ed07b624ebc9e8c5d077c96ba8950acc636cbded8677b962ac",
+    "hash": "3bbce32e07bb1420f35d05df8731da6107cd9450e371e3cbba26fdb374291290"
+  },
+  {
+    "index": 138,
+    "timestamp": "2026-10-22T03:00:27.935Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3bbce32e07bb1420f35d05df8731da6107cd9450e371e3cbba26fdb374291290",
+    "hash": "45c17ad99256aed9b482083c50abdaac8a532bf9b7eadc0ca6c0e44b241fcae9"
+  },
+  {
+    "index": 139,
+    "timestamp": "2026-10-22T03:00:27.936Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 8,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "45c17ad99256aed9b482083c50abdaac8a532bf9b7eadc0ca6c0e44b241fcae9",
+    "hash": "f5477c74a68e4cf26ad1dbefa777bcbabc915422b697d7f8e11047a201d3a12c"
+  },
+  {
+    "index": 140,
+    "timestamp": "2026-10-22T03:00:32.835Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f5477c74a68e4cf26ad1dbefa777bcbabc915422b697d7f8e11047a201d3a12c",
+    "hash": "08fccfe6925b092539df7536ebf77e0451e41e7473b9337b7cb82bffaab48cab"
+  },
+  {
+    "index": 141,
+    "timestamp": "2026-10-22T03:00:37.949Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "08fccfe6925b092539df7536ebf77e0451e41e7473b9337b7cb82bffaab48cab",
+    "hash": "6ccb74e5b055496029f2e36b8486ae42118315d7b9ab310f0fe3e3542c223710"
+  },
+  {
+    "index": 142,
+    "timestamp": "2026-10-22T03:00:42.858Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6ccb74e5b055496029f2e36b8486ae42118315d7b9ab310f0fe3e3542c223710",
+    "hash": "8b405c49f56705e873ff68bc9738bcb862aa783dc40291757455b03341c0c415"
+  },
+  {
+    "index": 143,
+    "timestamp": "2026-10-22T03:00:47.889Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8b405c49f56705e873ff68bc9738bcb862aa783dc40291757455b03341c0c415",
+    "hash": "79b4b9bb9df26ed229125ad5979f6fd03df44df70fd4c9d9d8fd81a1fedc6617"
+  },
+  {
+    "index": 144,
+    "timestamp": "2026-10-22T03:00:52.884Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "79b4b9bb9df26ed229125ad5979f6fd03df44df70fd4c9d9d8fd81a1fedc6617",
+    "hash": "8c52d1d3dbeb985b6b4bca12dc65fc78b197e897a0ad8ec7cfd059f38c13a533"
+  },
+  {
+    "index": 145,
+    "timestamp": "2026-10-22T03:01:02.236Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 18,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8c52d1d3dbeb985b6b4bca12dc65fc78b197e897a0ad8ec7cfd059f38c13a533",
+    "hash": "ee77e641c5040e97728f0abfb7d098f2d6c8649d969839852966a1e89debc168"
+  },
+  {
+    "index": 146,
+    "timestamp": "2026-10-22T03:01:02.238Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ee77e641c5040e97728f0abfb7d098f2d6c8649d969839852966a1e89debc168",
+    "hash": "b28f3e0546d5ffd9e6e9c6b1de33508f5dca9f51bbb1a3e16bf497554766aafa"
+  },
+  {
+    "index": 147,
+    "timestamp": "2026-10-22T03:01:02.239Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b28f3e0546d5ffd9e6e9c6b1de33508f5dca9f51bbb1a3e16bf497554766aafa",
+    "hash": "6e58f23f727546766cd68dea33c10f3e18c258782c69bb8d696e1bc20f5ff72f"
+  },
+  {
+    "index": 148,
+    "timestamp": "2026-10-22T03:01:02.240Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6e58f23f727546766cd68dea33c10f3e18c258782c69bb8d696e1bc20f5ff72f",
+    "hash": "8bb50943178a61350ad06810e172d9c8f499d35dac7dd7ee249c4bbe07f6916d"
+  },
+  {
+    "index": 149,
+    "timestamp": "2026-10-22T03:01:02.852Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 10,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8bb50943178a61350ad06810e172d9c8f499d35dac7dd7ee249c4bbe07f6916d",
+    "hash": "545a88f6fcd5f54880a13e75a4743d86b0721752e685bb59117b6be5d60ada96"
+  },
+  {
+    "index": 150,
+    "timestamp": "2026-10-22T03:01:07.755Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "545a88f6fcd5f54880a13e75a4743d86b0721752e685bb59117b6be5d60ada96",
+    "hash": "3faf67e52661b11600c05af4c6d4fc139e18461a2c2d1dea688e0355a04015ab"
+  },
+  {
+    "index": 151,
+    "timestamp": "2026-10-22T03:01:07.833Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3faf67e52661b11600c05af4c6d4fc139e18461a2c2d1dea688e0355a04015ab",
+    "hash": "b356428a9f9c23ee8f77aab5b0e4c9917895d99a731239cc97386400d4734755"
+  },
+  {
+    "index": 152,
+    "timestamp": "2026-10-22T03:01:07.835Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b356428a9f9c23ee8f77aab5b0e4c9917895d99a731239cc97386400d4734755",
+    "hash": "7fb6a2112890e618ebc2383bb0cd41afee30390cf1ce675a2c7723d9f7347f6b"
+  },
+  {
+    "index": 153,
+    "timestamp": "2026-10-22T03:01:12.746Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 29,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7fb6a2112890e618ebc2383bb0cd41afee30390cf1ce675a2c7723d9f7347f6b",
+    "hash": "81b8622986b3d8f7407621759812428c0f2848eb7c7a8a06a27f842e12797086"
+  },
+  {
+    "index": 154,
+    "timestamp": "2026-10-22T03:01:37.771Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "81b8622986b3d8f7407621759812428c0f2848eb7c7a8a06a27f842e12797086",
+    "hash": "a62a31433f8a01d5add09210eafb5d97217ad1ef81a055185ea4209832074d1b"
+  },
+  {
+    "index": 155,
+    "timestamp": "2026-10-22T03:03:07.156Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a62a31433f8a01d5add09210eafb5d97217ad1ef81a055185ea4209832074d1b",
+    "hash": "8c0436b3c3ee769c26699d96d284da8e44e2f90d803765a6966fe7a389b34656"
+  },
+  {
+    "index": 156,
+    "timestamp": "2026-10-22T03:03:07.190Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8c0436b3c3ee769c26699d96d284da8e44e2f90d803765a6966fe7a389b34656",
+    "hash": "e79ce204d2e41a8ff01371c7a017acf346e5191950ee10f723d4d5db17874e01"
+  },
+  {
+    "index": 157,
+    "timestamp": "2026-10-22T03:03:07.195Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e79ce204d2e41a8ff01371c7a017acf346e5191950ee10f723d4d5db17874e01",
+    "hash": "3dc11f3e7c849a0473eff7c6f581abe2a239ce5569c217f5a561ab26565fc5cf"
+  },
+  {
+    "index": 158,
+    "timestamp": "2026-10-22T03:03:07.363Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3dc11f3e7c849a0473eff7c6f581abe2a239ce5569c217f5a561ab26565fc5cf",
+    "hash": "71f34c86e04b0b3f92e1986748e3853bbc08533d76ae0f16ddf051d279514360"
+  },
+  {
+    "index": 159,
+    "timestamp": "2026-10-22T03:03:07.365Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "71f34c86e04b0b3f92e1986748e3853bbc08533d76ae0f16ddf051d279514360",
+    "hash": "6c89805b338cace8e3fbea68c340d195989e5254f1685665d2882870af8da87d"
+  },
+  {
+    "index": 160,
+    "timestamp": "2026-10-22T03:03:07.438Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6c89805b338cace8e3fbea68c340d195989e5254f1685665d2882870af8da87d",
+    "hash": "a4d83f9bce9b7cbeb74c070adaaf7a2b2d0af0b2c23cff7ce69a9f8cc5dafa32"
+  },
+  {
+    "index": 161,
+    "timestamp": "2026-10-22T03:03:07.440Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a4d83f9bce9b7cbeb74c070adaaf7a2b2d0af0b2c23cff7ce69a9f8cc5dafa32",
+    "hash": "30bf3a28460b09f6dcb2d8636b07a0b1dbde975a63a2e31104e604c41075c85f"
+  },
+  {
+    "index": 162,
+    "timestamp": "2026-10-22T03:03:07.441Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 24,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "30bf3a28460b09f6dcb2d8636b07a0b1dbde975a63a2e31104e604c41075c85f",
+    "hash": "f4741e3bd6c15793c4eed036175075603ae0e15da1d1cfde0f483eb594ee3e32"
+  },
+  {
+    "index": 163,
+    "timestamp": "2026-10-22T03:03:07.441Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f4741e3bd6c15793c4eed036175075603ae0e15da1d1cfde0f483eb594ee3e32",
+    "hash": "7e2db92bed5320d860633392fa598a6ab984b20418e09f81ecbf5b68bb61641f"
+  },
+  {
+    "index": 164,
+    "timestamp": "2026-10-22T03:03:07.442Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7e2db92bed5320d860633392fa598a6ab984b20418e09f81ecbf5b68bb61641f",
+    "hash": "dce95ab81c3291202cf1928deff0d7a2f9f30b922d0fb2612886f001bfdf605e"
+  },
+  {
+    "index": 165,
+    "timestamp": "2026-10-22T03:03:07.444Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "dce95ab81c3291202cf1928deff0d7a2f9f30b922d0fb2612886f001bfdf605e",
+    "hash": "7c347ae1cd98408abfb2a85eafb7d91ee3755a6e6e4a364ce66bdefe44eba8e2"
+  },
+  {
+    "index": 166,
+    "timestamp": "2026-10-22T03:03:07.445Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7c347ae1cd98408abfb2a85eafb7d91ee3755a6e6e4a364ce66bdefe44eba8e2",
+    "hash": "59bda4410463745555aa58fe88208f2572bd9698e51b65ba04c0552845ad05ee"
+  },
+  {
+    "index": 167,
+    "timestamp": "2026-10-22T03:03:07.446Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "59bda4410463745555aa58fe88208f2572bd9698e51b65ba04c0552845ad05ee",
+    "hash": "4641e7928fba65b0b6eeab75f197a77c50ea9be7ce29a4ae81d380a1559f3eae"
+  },
+  {
+    "index": 168,
+    "timestamp": "2026-10-22T03:03:07.589Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4641e7928fba65b0b6eeab75f197a77c50ea9be7ce29a4ae81d380a1559f3eae",
+    "hash": "f00a28e67876985b63bf510f7dc00d74331083041f328be01e81a7167c7d3d97"
+  },
+  {
+    "index": 169,
+    "timestamp": "2026-10-22T03:03:07.592Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f00a28e67876985b63bf510f7dc00d74331083041f328be01e81a7167c7d3d97",
+    "hash": "f43f68169d23c7e6ac14e00f40c884b2bf129d242bb69e48b85e5bb685db7d71"
+  },
+  {
+    "index": 170,
+    "timestamp": "2026-10-22T03:03:07.594Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f43f68169d23c7e6ac14e00f40c884b2bf129d242bb69e48b85e5bb685db7d71",
+    "hash": "1e54c81e191371769854be91ea552a331bdd0f926ef06ed8196e8939fc64f4aa"
+  },
+  {
+    "index": 171,
+    "timestamp": "2026-10-22T03:03:07.595Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1e54c81e191371769854be91ea552a331bdd0f926ef06ed8196e8939fc64f4aa",
+    "hash": "e597a6c202f901a70456cc847850f5749df541230b9d845c0e54eaa56c2ecea0"
+  },
+  {
+    "index": 172,
+    "timestamp": "2026-10-22T03:03:07.596Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e597a6c202f901a70456cc847850f5749df541230b9d845c0e54eaa56c2ecea0",
+    "hash": "5529b04eff1421d4b59d299185b68bced0fa718c7b16b3e3b1c641571bd5baeb"
+  },
+  {
+    "index": 173,
+    "timestamp": "2026-10-22T03:03:07.599Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5529b04eff1421d4b59d299185b68bced0fa718c7b16b3e3b1c641571bd5baeb",
+    "hash": "f85bd16ce3c6c8087d928ed2353afbf1c4f88346d9e2d59bea41a33f58e3f31f"
+  },
+  {
+    "index": 174,
+    "timestamp": "2026-10-22T03:03:07.600Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f85bd16ce3c6c8087d928ed2353afbf1c4f88346d9e2d59bea41a33f58e3f31f",
+    "hash": "2dec03601187442f151ae48abb5cb62eab3f9e2b2c35084c4d8f702f778b419a"
+  },
+  {
+    "index": 175,
+    "timestamp": "2026-10-22T03:03:07.659Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2dec03601187442f151ae48abb5cb62eab3f9e2b2c35084c4d8f702f778b419a",
+    "hash": "c186d57bd07d968828b91f9b0939bf874ab60379f975dac97cb02a3efa215a58"
+  },
+  {
+    "index": 176,
+    "timestamp": "2026-10-22T03:03:07.662Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c186d57bd07d968828b91f9b0939bf874ab60379f975dac97cb02a3efa215a58",
+    "hash": "14407f2903dbe8dbfe150860edc7fc81536bb8c0efb9823d204137bdcf597a5e"
+  },
+  {
+    "index": 177,
+    "timestamp": "2026-10-22T03:03:07.858Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "14407f2903dbe8dbfe150860edc7fc81536bb8c0efb9823d204137bdcf597a5e",
+    "hash": "b8ac17186b18c1df54605dddabf0c08086550b0045a9e32f11fa2eafadfc7dff"
+  },
+  {
+    "index": 178,
+    "timestamp": "2026-10-22T03:03:07.969Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b8ac17186b18c1df54605dddabf0c08086550b0045a9e32f11fa2eafadfc7dff",
+    "hash": "7ff70462900095c801a7eb79a0292e32de97b448f6a85ed77fc8678ebbb2f258"
+  },
+  {
+    "index": 179,
+    "timestamp": "2026-10-22T03:03:14.234Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7ff70462900095c801a7eb79a0292e32de97b448f6a85ed77fc8678ebbb2f258",
+    "hash": "02a37927e9e288343e10b01f1b11dd7fc15cc603c70c22f389c8b1a78bc23ba3"
+  },
+  {
+    "index": 180,
+    "timestamp": "2026-10-22T03:03:14.237Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "02a37927e9e288343e10b01f1b11dd7fc15cc603c70c22f389c8b1a78bc23ba3",
+    "hash": "f9b32f8173d168aeaefa0383cef54271236262324568005078684cfa46405098"
+  },
+  {
+    "index": 181,
+    "timestamp": "2026-10-22T03:03:19.748Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f9b32f8173d168aeaefa0383cef54271236262324568005078684cfa46405098",
+    "hash": "d05b8f11a17c93fb6eda4a07823b383ffd350a3cd68181deddb41864e2310d2e"
+  },
+  {
+    "index": 182,
+    "timestamp": "2026-10-22T03:03:22.720Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 19,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d05b8f11a17c93fb6eda4a07823b383ffd350a3cd68181deddb41864e2310d2e",
+    "hash": "eb92fac7e2835560162f77a52b0eb46cd079ce79fde8d9874fa111b076c9c048"
+  },
+  {
+    "index": 183,
+    "timestamp": "2026-10-22T03:03:22.846Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 12,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "eb92fac7e2835560162f77a52b0eb46cd079ce79fde8d9874fa111b076c9c048",
+    "hash": "4c6698b360b40491a2114a9626191ef5063ad6c26dfda49b0477bbe057975d10"
+  },
+  {
+    "index": 184,
+    "timestamp": "2026-10-22T03:03:22.849Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4c6698b360b40491a2114a9626191ef5063ad6c26dfda49b0477bbe057975d10",
+    "hash": "ead36c2dc7a4645dc72a4686802cfe2bfb18a8fe6c439d8744c1dc8da84bc730"
+  },
+  {
+    "index": 185,
+    "timestamp": "2026-10-22T03:03:28.327Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ead36c2dc7a4645dc72a4686802cfe2bfb18a8fe6c439d8744c1dc8da84bc730",
+    "hash": "151d4e26a1f325736081f1b7be45b23bc1d7ef044552ea61a1a7da6b483c63b8"
+  },
+  {
+    "index": 186,
+    "timestamp": "2026-10-22T03:03:33.262Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "151d4e26a1f325736081f1b7be45b23bc1d7ef044552ea61a1a7da6b483c63b8",
+    "hash": "436c7536e71c53b3c7f042569d4e791f3d8a7831069bc2c19379b60ab463eb18"
+  },
+  {
+    "index": 187,
+    "timestamp": "2026-10-22T03:03:33.407Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "436c7536e71c53b3c7f042569d4e791f3d8a7831069bc2c19379b60ab463eb18",
+    "hash": "641fb115de7e1cd0150d920ba1a60dfebfbcc27717a987d045d6ca1e36c972d2"
+  },
+  {
+    "index": 188,
+    "timestamp": "2026-10-22T03:03:33.410Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 19,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "641fb115de7e1cd0150d920ba1a60dfebfbcc27717a987d045d6ca1e36c972d2",
+    "hash": "e6d6dda052f14dad319039c53d040b17288a1a28f50ef2d95f537471f4b16c0b"
+  },
+  {
+    "index": 189,
+    "timestamp": "2026-10-22T03:03:49.136Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e6d6dda052f14dad319039c53d040b17288a1a28f50ef2d95f537471f4b16c0b",
+    "hash": "bf9258b65fc2b60557db35d950b14e1e280def4e8a727141ff87d25d8caa2e82"
+  },
+  {
+    "index": 190,
+    "timestamp": "2026-10-22T03:03:49.139Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 10,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "bf9258b65fc2b60557db35d950b14e1e280def4e8a727141ff87d25d8caa2e82",
+    "hash": "df95f0a21b6e4b2eab2262bf47cf84cd1d7d383c77d43fda7f3edfec00ba5763"
+  },
+  {
+    "index": 191,
+    "timestamp": "2026-10-22T03:03:49.141Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 25,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "df95f0a21b6e4b2eab2262bf47cf84cd1d7d383c77d43fda7f3edfec00ba5763",
+    "hash": "f451c73a44d41ed4b073c8f13553d9e3615a6cf84860cb51494b99202caa6a7a"
+  },
+  {
+    "index": 192,
+    "timestamp": "2026-10-22T03:03:49.142Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f451c73a44d41ed4b073c8f13553d9e3615a6cf84860cb51494b99202caa6a7a",
+    "hash": "2c6759b05efbda02625adb4adaa325caac8a6f28df6dedd72f813c2f7a8617fc"
+  },
+  {
+    "index": 193,
+    "timestamp": "2026-10-22T03:03:49.144Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2c6759b05efbda02625adb4adaa325caac8a6f28df6dedd72f813c2f7a8617fc",
+    "hash": "fb8586b299e9c4f020ef6e4afe336308958256f22a5c760b5cf52a2bb7729cee"
+  },
+  {
+    "index": 194,
+    "timestamp": "2026-10-22T03:04:02.752Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fb8586b299e9c4f020ef6e4afe336308958256f22a5c760b5cf52a2bb7729cee",
+    "hash": "a7b3e886c0b3c3b1af756590dbe2a394da750dd5dc25e7f2c9cd8f5dd5288aed"
+  },
+  {
+    "index": 195,
+    "timestamp": "2026-10-22T03:04:02.948Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a7b3e886c0b3c3b1af756590dbe2a394da750dd5dc25e7f2c9cd8f5dd5288aed",
+    "hash": "8b3929b9262e9143d8b9f21796c44803b72ad117e78e3ebdc71dfd3e1b7e4a58"
+  },
+  {
+    "index": 196,
+    "timestamp": "2026-10-22T03:04:07.667Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8b3929b9262e9143d8b9f21796c44803b72ad117e78e3ebdc71dfd3e1b7e4a58",
+    "hash": "263a654ced3d4a9e42ad14b770cfa229f892d68261a4d6195cae17c613280eaf"
+  },
+  {
+    "index": 197,
+    "timestamp": "2026-10-22T03:04:07.855Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 13,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "263a654ced3d4a9e42ad14b770cfa229f892d68261a4d6195cae17c613280eaf",
+    "hash": "d1c1797a12c8fddc8584c2407d290133462018e401a96f3ff37c6bcf99a2f007"
+  },
+  {
+    "index": 198,
+    "timestamp": "2026-10-22T03:04:07.858Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d1c1797a12c8fddc8584c2407d290133462018e401a96f3ff37c6bcf99a2f007",
+    "hash": "b43b76cadb5f4ecdb49236c37741a6de7119199a002b651e97e9b7c70874c19a"
+  },
+  {
+    "index": 199,
+    "timestamp": "2026-10-22T03:04:12.906Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b43b76cadb5f4ecdb49236c37741a6de7119199a002b651e97e9b7c70874c19a",
+    "hash": "28bdebe9810dea6d38effc990ce6da14f9dc3b638d45c55d459fdb801f611794"
+  },
+  {
+    "index": 200,
+    "timestamp": "2026-10-22T03:04:17.709Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 27,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "28bdebe9810dea6d38effc990ce6da14f9dc3b638d45c55d459fdb801f611794",
+    "hash": "9b507f34d080c4aa0532d6762d5655fa46e7074cf4821579cab8bc3320ba82a1"
+  },
+  {
+    "index": 201,
+    "timestamp": "2026-10-22T03:04:29.895Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9b507f34d080c4aa0532d6762d5655fa46e7074cf4821579cab8bc3320ba82a1",
+    "hash": "f090315f39c0cf6e007a4521ea97cfaebdf4198b8b88b694dd6a1ceed30da0f9"
+  },
+  {
+    "index": 202,
+    "timestamp": "2026-10-22T03:04:30.108Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f090315f39c0cf6e007a4521ea97cfaebdf4198b8b88b694dd6a1ceed30da0f9",
+    "hash": "b27de767e30d26e25fcc7a013164adae4dcc102e9960bad194f50d642c0b76f9"
+  },
+  {
+    "index": 203,
+    "timestamp": "2026-10-22T03:04:38.091Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b27de767e30d26e25fcc7a013164adae4dcc102e9960bad194f50d642c0b76f9",
+    "hash": "3e34593c486ba414d333add25f45c175d6dc4097ba9a200c42571591a96025b2"
+  },
+  {
+    "index": 204,
+    "timestamp": "2026-10-22T03:04:38.095Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 9,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3e34593c486ba414d333add25f45c175d6dc4097ba9a200c42571591a96025b2",
+    "hash": "9b0c03c92c88149cbc47365b9d2c3fcf75790bf600ad00317ab71203a6c7e742"
+  },
+  {
+    "index": 205,
+    "timestamp": "2026-10-22T03:04:38.097Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9b0c03c92c88149cbc47365b9d2c3fcf75790bf600ad00317ab71203a6c7e742",
+    "hash": "8bc4a7af8d1c8acb42600fe1260fefee4f91d0f0498f8d71db9af890e448af8e"
+  },
+  {
+    "index": 206,
+    "timestamp": "2026-10-22T03:04:42.910Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8bc4a7af8d1c8acb42600fe1260fefee4f91d0f0498f8d71db9af890e448af8e",
+    "hash": "4a4b4f8629607f058517e025bd3e63162ebca73446c169d0360fe9bb6a6b5fa6"
+  },
+  {
+    "index": 207,
+    "timestamp": "2026-10-22T03:04:47.891Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 17,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4a4b4f8629607f058517e025bd3e63162ebca73446c169d0360fe9bb6a6b5fa6",
+    "hash": "375596594f3f3a4f756eea5b6f4330aa7ebc454b9f4bc58d54b405b32d513f93"
+  },
+  {
+    "index": 208,
+    "timestamp": "2026-10-22T03:04:47.892Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "375596594f3f3a4f756eea5b6f4330aa7ebc454b9f4bc58d54b405b32d513f93",
+    "hash": "a0484921db7e6805deb3522c051119f1393b80f5ce129e2d5a70bd51e3d3cfe7"
+  },
+  {
+    "index": 209,
+    "timestamp": "2026-10-22T03:04:52.944Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a0484921db7e6805deb3522c051119f1393b80f5ce129e2d5a70bd51e3d3cfe7",
+    "hash": "233e6d98774db19e8e49f90c2645f55ba3a73ad7d19ece76362e2cd621778580"
+  },
+  {
+    "index": 210,
+    "timestamp": "2026-10-22T03:04:58.247Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "233e6d98774db19e8e49f90c2645f55ba3a73ad7d19ece76362e2cd621778580",
+    "hash": "9cd66f22deb024cd28197ea00a54e5d1f98a3e602291b4914b571bc53723ca66"
+  },
+  {
+    "index": 211,
+    "timestamp": "2026-10-22T03:05:30.934Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9cd66f22deb024cd28197ea00a54e5d1f98a3e602291b4914b571bc53723ca66",
+    "hash": "3bdf9a33015880df4932e462d7c39201270387faae85c67d4db1f68bf8187afe"
+  },
+  {
+    "index": 212,
+    "timestamp": "2026-10-22T03:05:30.937Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3bdf9a33015880df4932e462d7c39201270387faae85c67d4db1f68bf8187afe",
+    "hash": "94e539abd00581eebd3d9222cf29d09271d08c5756758ef1a4114b107ad98ab3"
+  },
+  {
+    "index": 213,
+    "timestamp": "2026-10-22T03:05:31.142Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "94e539abd00581eebd3d9222cf29d09271d08c5756758ef1a4114b107ad98ab3",
+    "hash": "bee137fda83fce3cbda4123a67a1a6155635b6473654a37560da77290dc6100c"
+  },
+  {
+    "index": 214,
+    "timestamp": "2026-10-22T03:05:31.322Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "bee137fda83fce3cbda4123a67a1a6155635b6473654a37560da77290dc6100c",
+    "hash": "b78253194d3f25e3700adaf637ce19a2ed6770b548d17ab51ab5ffbb5aebf86f"
+  },
+  {
+    "index": 215,
+    "timestamp": "2026-10-22T03:05:31.329Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b78253194d3f25e3700adaf637ce19a2ed6770b548d17ab51ab5ffbb5aebf86f",
+    "hash": "6bf8bc1117e69371bffae0154871f9e8000879264fc0b9482925ee71e2a0d0d0"
+  },
+  {
+    "index": 216,
+    "timestamp": "2026-10-22T03:05:31.336Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6bf8bc1117e69371bffae0154871f9e8000879264fc0b9482925ee71e2a0d0d0",
+    "hash": "82c7be5c18ebb95a1fe4cc669d46fc92e6f66c98492f72b3160be09d14d08626"
+  },
+  {
+    "index": 217,
+    "timestamp": "2026-10-22T03:05:31.338Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 24,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "82c7be5c18ebb95a1fe4cc669d46fc92e6f66c98492f72b3160be09d14d08626",
+    "hash": "de4e5e85cab65caea0dc08ffd7f76cce219d8251560dd3e83e20ec731595d31e"
+  },
+  {
+    "index": 218,
+    "timestamp": "2026-10-22T03:05:31.339Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 21,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "de4e5e85cab65caea0dc08ffd7f76cce219d8251560dd3e83e20ec731595d31e",
+    "hash": "8a52ae20f7afb6dc482778f8e079407bdd1ab8180b528bab6ffa68db7fc3e1b9"
+  },
+  {
+    "index": 219,
+    "timestamp": "2026-10-22T03:05:32.971Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 13,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8a52ae20f7afb6dc482778f8e079407bdd1ab8180b528bab6ffa68db7fc3e1b9",
+    "hash": "c64833852274a6e9f6022eaf38f2d85e8449f44aa0189018a0e538ef5f7551e9"
+  },
+  {
+    "index": 220,
+    "timestamp": "2026-10-22T03:05:38.065Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 11,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c64833852274a6e9f6022eaf38f2d85e8449f44aa0189018a0e538ef5f7551e9",
+    "hash": "a12a394175aa90632a127e671b408c5891fb63bbe0231f86c765a91e6a572bc8"
+  },
+  {
+    "index": 221,
+    "timestamp": "2026-10-22T03:05:57.437Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a12a394175aa90632a127e671b408c5891fb63bbe0231f86c765a91e6a572bc8",
+    "hash": "b6941d943b0981fbd41dd5c2efde40434f319b1e118c1970fb2e3dca9535523d"
+  },
+  {
+    "index": 222,
+    "timestamp": "2026-10-22T03:05:57.439Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b6941d943b0981fbd41dd5c2efde40434f319b1e118c1970fb2e3dca9535523d",
+    "hash": "df7f2c90b898ba665a9be48a34012277ce9f067fdfcfe8c6312b98d9cebbc9e3"
+  },
+  {
+    "index": 223,
+    "timestamp": "2026-10-22T03:05:57.440Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 14,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "df7f2c90b898ba665a9be48a34012277ce9f067fdfcfe8c6312b98d9cebbc9e3",
+    "hash": "83aa9b3414d41c4727748810ffb9e242676713fabd3487b9e94b60a77440bc42"
+  },
+  {
+    "index": 224,
+    "timestamp": "2026-10-22T03:05:58.257Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "83aa9b3414d41c4727748810ffb9e242676713fabd3487b9e94b60a77440bc42",
+    "hash": "a9392eae02148cc770209f4586e4fa2e67928586296fcfac64532729c9d3b7e4"
+  },
+  {
+    "index": 225,
+    "timestamp": "2026-10-22T03:05:58.259Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a9392eae02148cc770209f4586e4fa2e67928586296fcfac64532729c9d3b7e4",
+    "hash": "69c3c106cf0f6717a6bf848d49fcd8e7e784f181c25120b1d761e3fc226e03f6"
+  },
+  {
+    "index": 226,
+    "timestamp": "2026-10-22T03:05:58.262Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "69c3c106cf0f6717a6bf848d49fcd8e7e784f181c25120b1d761e3fc226e03f6",
+    "hash": "0edf868698b55dd85cb5646850087ccf3f4f9d2e66441242663e73f90115fa27"
+  },
+  {
+    "index": 227,
+    "timestamp": "2026-10-22T03:06:02.131Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0edf868698b55dd85cb5646850087ccf3f4f9d2e66441242663e73f90115fa27",
+    "hash": "19912c3a2bc55a213cc3ec8cdbee27485d200ee9d69bd2089c9e00bc31d1288d"
+  },
+  {
+    "index": 228,
+    "timestamp": "2026-10-22T03:06:02.762Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 13,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "19912c3a2bc55a213cc3ec8cdbee27485d200ee9d69bd2089c9e00bc31d1288d",
+    "hash": "5c0e2a17f2fe329528bfce4fabeffa5987e5ebfc10411e4511ac6bc4b3049a36"
+  },
+  {
+    "index": 229,
+    "timestamp": "2026-10-22T03:06:03.058Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5c0e2a17f2fe329528bfce4fabeffa5987e5ebfc10411e4511ac6bc4b3049a36",
+    "hash": "77c2aad644b65ac767005a45f0a9b0fee4d3caef3a4f9348578fd04726b51a70"
+  },
+  {
+    "index": 230,
+    "timestamp": "2026-10-22T03:06:03.061Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "77c2aad644b65ac767005a45f0a9b0fee4d3caef3a4f9348578fd04726b51a70",
+    "hash": "437ae5a6f617e840acf3f6827d26af1362b2117dd2f341a02415e4238ca7b276"
+  },
+  {
+    "index": 231,
+    "timestamp": "2026-10-22T03:06:07.878Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "437ae5a6f617e840acf3f6827d26af1362b2117dd2f341a02415e4238ca7b276",
+    "hash": "71c657ed5790cf566fb202db01fd14d889eaefb1475b20c91046ceacdbb8e04a"
+  },
+  {
+    "index": 232,
+    "timestamp": "2026-10-22T03:06:12.691Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "71c657ed5790cf566fb202db01fd14d889eaefb1475b20c91046ceacdbb8e04a",
+    "hash": "f4fe52e0c68e06c9a27f5a2b4d6773f373147b1ee793004c72be9001f2a5516c"
+  },
+  {
+    "index": 233,
+    "timestamp": "2026-10-22T03:06:12.884Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 9,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f4fe52e0c68e06c9a27f5a2b4d6773f373147b1ee793004c72be9001f2a5516c",
+    "hash": "62588d6eeb1f5fa72fa06b7846727202160717631a0eb1f4d11c7e9a157ca8f7"
+  },
+  {
+    "index": 234,
+    "timestamp": "2026-10-22T03:06:18.300Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "62588d6eeb1f5fa72fa06b7846727202160717631a0eb1f4d11c7e9a157ca8f7",
+    "hash": "adc04834a7600bfee5a70eee4f9bbb56805b2e07cf823e47fab123c04f321749"
+  },
+  {
+    "index": 235,
+    "timestamp": "2026-10-22T03:06:22.756Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 18,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "adc04834a7600bfee5a70eee4f9bbb56805b2e07cf823e47fab123c04f321749",
+    "hash": "c8084930806a739dc565ef7d56d55c96bf2b5e27ceb6e843df73fe5f1c98ac59"
+  },
+  {
+    "index": 236,
+    "timestamp": "2026-10-22T03:06:27.837Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c8084930806a739dc565ef7d56d55c96bf2b5e27ceb6e843df73fe5f1c98ac59",
+    "hash": "e7834fe3195644cb421176af3cf6049b84d20190ebf92d249d62359e0350291e"
+  },
+  {
+    "index": 237,
+    "timestamp": "2026-10-22T03:06:32.953Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e7834fe3195644cb421176af3cf6049b84d20190ebf92d249d62359e0350291e",
+    "hash": "ee4d50f51331b69eae933c6b1a5e40af0cd00f28725c9f51410864eb70fd98fa"
+  },
+  {
+    "index": 238,
+    "timestamp": "2026-10-22T03:06:32.956Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ee4d50f51331b69eae933c6b1a5e40af0cd00f28725c9f51410864eb70fd98fa",
+    "hash": "8d06b126141be47a642eb1fd31557c663d7cbb61cb7b78ec42974bcda0a18c46"
+  },
+  {
+    "index": 239,
+    "timestamp": "2026-10-22T03:06:32.957Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8d06b126141be47a642eb1fd31557c663d7cbb61cb7b78ec42974bcda0a18c46",
+    "hash": "beaba022be000475b0dc4067e928d3d45a8870504d1bf3178b62726ede3b4abf"
+  },
+  {
+    "index": 240,
+    "timestamp": "2026-10-22T03:06:42.696Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "beaba022be000475b0dc4067e928d3d45a8870504d1bf3178b62726ede3b4abf",
+    "hash": "d769e61975281aecc52f510e1002cc4557742982693882743408eb5addb7b8fa"
+  },
+  {
+    "index": 241,
+    "timestamp": "2026-10-22T03:06:42.884Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d769e61975281aecc52f510e1002cc4557742982693882743408eb5addb7b8fa",
+    "hash": "a20b281ef55316cfc6b3d552541fd5a5eeeb40cfe7ab40991f68a84afae7b925"
+  },
+  {
+    "index": 242,
+    "timestamp": "2026-10-22T03:06:42.885Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 9,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a20b281ef55316cfc6b3d552541fd5a5eeeb40cfe7ab40991f68a84afae7b925",
+    "hash": "563f2dc9374c3ba68656e004e7e193de07f52e0dfba76fc796aa86f13e1349b8"
+  },
+  {
+    "index": 243,
+    "timestamp": "2026-10-22T03:06:47.910Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "563f2dc9374c3ba68656e004e7e193de07f52e0dfba76fc796aa86f13e1349b8",
+    "hash": "2cece525d2d817473101de9c311e77b046227ee50209d92557ef527a3e77e45c"
+  },
+  {
+    "index": 244,
+    "timestamp": "2026-10-22T03:06:52.736Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2cece525d2d817473101de9c311e77b046227ee50209d92557ef527a3e77e45c",
+    "hash": "8b4e9d8314e00b9ede8682644f7ef9ba12e10cd3ce0ee8ef9015928330c49e1a"
+  },
+  {
+    "index": 245,
+    "timestamp": "2026-10-22T03:06:52.924Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8b4e9d8314e00b9ede8682644f7ef9ba12e10cd3ce0ee8ef9015928330c49e1a",
+    "hash": "19aa91405d06cb27e9c67d7b608e84fcfb5855cf1271b5b26fe5ec2f1e607acb"
+  },
+  {
+    "index": 246,
+    "timestamp": "2026-10-22T03:06:59.605Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "19aa91405d06cb27e9c67d7b608e84fcfb5855cf1271b5b26fe5ec2f1e607acb",
+    "hash": "ba4eda69b745a264dc73ac26d6b0934ccc57acdfeb1cc532a560a17c6f672eba"
+  },
+  {
+    "index": 247,
+    "timestamp": "2026-10-22T03:06:59.608Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 30,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ba4eda69b745a264dc73ac26d6b0934ccc57acdfeb1cc532a560a17c6f672eba",
+    "hash": "168d94fbd1469dc4c3252ed3d215d4fd7d604895cc1c9127e6c327665dc3c870"
+  },
+  {
+    "index": 248,
+    "timestamp": "2026-10-22T03:07:03.103Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "168d94fbd1469dc4c3252ed3d215d4fd7d604895cc1c9127e6c327665dc3c870",
+    "hash": "297f3b8d091fa56770d5cf21dbedff0abdafce016872a1f2b24a30e992f956e7"
+  },
+  {
+    "index": 249,
+    "timestamp": "2026-10-22T03:07:07.895Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "297f3b8d091fa56770d5cf21dbedff0abdafce016872a1f2b24a30e992f956e7",
+    "hash": "993e280168c4283851b055321f85dd0c798595532b61474578f4ce450afd31a7"
+  },
+  {
+    "index": 250,
+    "timestamp": "2026-10-22T03:07:17.826Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "993e280168c4283851b055321f85dd0c798595532b61474578f4ce450afd31a7",
+    "hash": "240234e60a3484a1e93b07df1c234adbc0d4bfd465053b8c9826d9b25d8975a1"
+  },
+  {
+    "index": 251,
+    "timestamp": "2026-10-22T03:07:18.148Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 15,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "240234e60a3484a1e93b07df1c234adbc0d4bfd465053b8c9826d9b25d8975a1",
+    "hash": "88a765e81e1cfeb7fdd1cea701c5f09a5e25468baa8f916b7a94c4a35e68af48"
+  },
+  {
+    "index": 252,
+    "timestamp": "2026-10-22T03:07:22.928Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "88a765e81e1cfeb7fdd1cea701c5f09a5e25468baa8f916b7a94c4a35e68af48",
+    "hash": "e2a528451d9c6b0c1f00a9f596168063879dd4a7473cf82e85af19b8329053d8"
+  },
+  {
+    "index": 253,
+    "timestamp": "2026-10-22T03:07:27.966Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e2a528451d9c6b0c1f00a9f596168063879dd4a7473cf82e85af19b8329053d8",
+    "hash": "fdfdf8c12eee83b83624f161983aced4b761492168a664b5e5af44f8f32b8b8a"
+  },
+  {
+    "index": 254,
+    "timestamp": "2026-10-22T03:07:32.961Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fdfdf8c12eee83b83624f161983aced4b761492168a664b5e5af44f8f32b8b8a",
+    "hash": "58c3040d190aa6c09b68774ce1fe3c8a2e323d9411e28bffbf84e8284b5bec23"
+  },
+  {
+    "index": 255,
+    "timestamp": "2026-10-22T03:07:38.700Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "58c3040d190aa6c09b68774ce1fe3c8a2e323d9411e28bffbf84e8284b5bec23",
+    "hash": "837c7d9b77699296187bdde88940b9f1de0d8d35c500fc80e785b834f3bba8cc"
+  },
+  {
+    "index": 256,
+    "timestamp": "2026-10-22T03:07:43.002Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "837c7d9b77699296187bdde88940b9f1de0d8d35c500fc80e785b834f3bba8cc",
+    "hash": "33d0401953eae367fe9f50dea5d816c442ac3b49d8aadbe3b879fe8cc4000cf2"
+  },
+  {
+    "index": 257,
+    "timestamp": "2026-10-22T03:07:57.433Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "33d0401953eae367fe9f50dea5d816c442ac3b49d8aadbe3b879fe8cc4000cf2",
+    "hash": "457b638a035d5b01afd00d5d63f21facbbbba2ebc98a632141beb3eeac86f124"
+  },
+  {
+    "index": 258,
+    "timestamp": "2026-10-22T03:08:22.345Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "457b638a035d5b01afd00d5d63f21facbbbba2ebc98a632141beb3eeac86f124",
+    "hash": "bbe0da5b95f548133de78116b6ae578543c03c4d0c11e804d457318b62775157"
+  },
+  {
+    "index": 259,
+    "timestamp": "2026-10-22T03:08:22.348Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "bbe0da5b95f548133de78116b6ae578543c03c4d0c11e804d457318b62775157",
+    "hash": "3a1ade62919010bd0f06f264cddabd928d05b068f8f770f40c27676a99ce7cf9"
+  },
+  {
+    "index": 260,
+    "timestamp": "2026-10-22T03:08:22.350Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3a1ade62919010bd0f06f264cddabd928d05b068f8f770f40c27676a99ce7cf9",
+    "hash": "b92a2fc405f16b067f4e7a6de51f0010b919d0a576a6c88d0c6e156959080d43"
+  },
+  {
+    "index": 261,
+    "timestamp": "2026-10-22T03:08:22.655Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b92a2fc405f16b067f4e7a6de51f0010b919d0a576a6c88d0c6e156959080d43",
+    "hash": "ab29653da596fae89f61bc26ff8768fd63349ea0c9e1adca6dfb92d788ac85b6"
+  },
+  {
+    "index": 262,
+    "timestamp": "2026-10-22T03:08:22.657Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ab29653da596fae89f61bc26ff8768fd63349ea0c9e1adca6dfb92d788ac85b6",
+    "hash": "a492db1770026b311fd10a8aa04fe0deff0545c7c70e09576fd10d61207c0b76"
+  },
+  {
+    "index": 263,
+    "timestamp": "2026-10-22T03:09:17.774Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a492db1770026b311fd10a8aa04fe0deff0545c7c70e09576fd10d61207c0b76",
+    "hash": "06c8da70d2674d259f1c8a9e012613ed965be8a8be14dca7cb0f0933b2429e7b"
+  },
+  {
+    "index": 264,
+    "timestamp": "2026-10-22T03:09:22.346Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "06c8da70d2674d259f1c8a9e012613ed965be8a8be14dca7cb0f0933b2429e7b",
+    "hash": "167c0c0f8522127165cd8ea9f150074ca44040676c77e6daae2f870dc9b88066"
+  },
+  {
+    "index": 265,
+    "timestamp": "2026-10-22T03:09:27.767Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "167c0c0f8522127165cd8ea9f150074ca44040676c77e6daae2f870dc9b88066",
+    "hash": "9ec109f04681de1c1fbaa3b56417315f724d1069d9884ad485a59f5ebf96616c"
+  },
+  {
+    "index": 266,
+    "timestamp": "2026-10-22T03:09:32.325Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9ec109f04681de1c1fbaa3b56417315f724d1069d9884ad485a59f5ebf96616c",
+    "hash": "60636286b63b1558e0695f4dbf9861e5318e88d95ace875e72c926da77268143"
+  },
+  {
+    "index": 267,
+    "timestamp": "2026-10-22T03:09:32.976Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 12,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "60636286b63b1558e0695f4dbf9861e5318e88d95ace875e72c926da77268143",
+    "hash": "4941dcabdb905b98144208b3d57a0cbd2b103d33d1078251f3e3aea51ccb8a7b"
+  },
+  {
+    "index": 268,
+    "timestamp": "2026-10-22T03:09:37.378Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4941dcabdb905b98144208b3d57a0cbd2b103d33d1078251f3e3aea51ccb8a7b",
+    "hash": "fb082323c99f116d561e757e0e8cff1bbd5c21693413fb35e37ca08bee8e678e"
+  },
+  {
+    "index": 269,
+    "timestamp": "2026-10-22T03:09:53.783Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fb082323c99f116d561e757e0e8cff1bbd5c21693413fb35e37ca08bee8e678e",
+    "hash": "08526acb751dce8015ed87f5e9c94924fa4ffb8e253922c52f8ac36e20450bb8"
+  },
+  {
+    "index": 270,
+    "timestamp": "2026-10-22T03:09:54.233Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "08526acb751dce8015ed87f5e9c94924fa4ffb8e253922c52f8ac36e20450bb8",
+    "hash": "1de62d993840967becf171490df5dccfa17f45b77e19d0676bbb70275e848a9f"
+  },
+  {
+    "index": 271,
+    "timestamp": "2026-10-22T03:09:54.235Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 30,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1de62d993840967becf171490df5dccfa17f45b77e19d0676bbb70275e848a9f",
+    "hash": "189664018b2310df784ae2604b4b01f1e9300bf5abdb88b88d8bb54d25c045bc"
+  },
+  {
+    "index": 272,
+    "timestamp": "2026-10-22T03:09:54.237Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "189664018b2310df784ae2604b4b01f1e9300bf5abdb88b88d8bb54d25c045bc",
+    "hash": "1da9eba45f4309dbb56c64b9bd7c146ed79aac9eadea79a41e0f4a6fb2f8995a"
+  },
+  {
+    "index": 273,
+    "timestamp": "2026-10-22T03:09:54.239Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1da9eba45f4309dbb56c64b9bd7c146ed79aac9eadea79a41e0f4a6fb2f8995a",
+    "hash": "0c74bbf30c00f65ff0778b0e03b2ee3ce77829b9b78d865d0236081bd6e407f7"
+  },
+  {
+    "index": 274,
+    "timestamp": "2026-10-22T03:10:02.481Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0c74bbf30c00f65ff0778b0e03b2ee3ce77829b9b78d865d0236081bd6e407f7",
+    "hash": "2a7e6cc6d19875720c063bc9f55b3eecf28bae1430f941d4497a39d09e3406e8"
+  },
+  {
+    "index": 275,
+    "timestamp": "2026-10-22T03:10:02.999Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "2a7e6cc6d19875720c063bc9f55b3eecf28bae1430f941d4497a39d09e3406e8",
+    "hash": "67d92c90c2f43b0b942aacb1505dbdb43a1cfecbeb5a1eeaa022490923faf922"
+  },
+  {
+    "index": 276,
+    "timestamp": "2026-10-22T03:10:03.001Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "67d92c90c2f43b0b942aacb1505dbdb43a1cfecbeb5a1eeaa022490923faf922",
+    "hash": "c20f9f5d3e3909e96860cfe888b75d4239ff5189b1592f98626b5a70511f9e50"
+  },
+  {
+    "index": 277,
+    "timestamp": "2026-10-22T03:10:13.129Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 22,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c20f9f5d3e3909e96860cfe888b75d4239ff5189b1592f98626b5a70511f9e50",
+    "hash": "f64c14efe7ffbc95bd188612272344cb06f31a9f39379c56b557603e6be01937"
+  },
+  {
+    "index": 278,
+    "timestamp": "2026-10-22T03:10:18.293Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f64c14efe7ffbc95bd188612272344cb06f31a9f39379c56b557603e6be01937",
+    "hash": "32a2f6c39e82e409f354917d94c540269d0e7406532b3f52b5edff3509c17988"
+  },
+  {
+    "index": 279,
+    "timestamp": "2026-10-22T03:10:28.399Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "32a2f6c39e82e409f354917d94c540269d0e7406532b3f52b5edff3509c17988",
+    "hash": "89e70921266695d845e1c01f0b461b1f605c321802c73031c6eef798f5e7e91e"
+  },
+  {
+    "index": 280,
+    "timestamp": "2026-10-22T03:10:28.401Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "89e70921266695d845e1c01f0b461b1f605c321802c73031c6eef798f5e7e91e",
+    "hash": "a6f35a26bd04ea3f56a59390def1733f026493c607fccaa79fc557bfc62dda1d"
+  },
+  {
+    "index": 281,
+    "timestamp": "2026-10-22T03:10:28.403Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a6f35a26bd04ea3f56a59390def1733f026493c607fccaa79fc557bfc62dda1d",
+    "hash": "90f9a7d3853dd156d399959b3c27ae5b0ea8012747e61195288465efd85b9653"
+  },
+  {
+    "index": 282,
+    "timestamp": "2026-10-22T03:10:28.404Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "90f9a7d3853dd156d399959b3c27ae5b0ea8012747e61195288465efd85b9653",
+    "hash": "351906acdc11e13e33e4eb1259b3818af04db61313e0bdbd2d416f35f1680c85"
+  },
+  {
+    "index": 283,
+    "timestamp": "2026-10-22T03:10:28.406Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 19,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "351906acdc11e13e33e4eb1259b3818af04db61313e0bdbd2d416f35f1680c85",
+    "hash": "6bd4a69a2f083449caf835b4cbffaa2ae90016b4ad19b28aeb6b34f9723b5b2d"
+  },
+  {
+    "index": 284,
+    "timestamp": "2026-10-22T03:10:28.407Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6bd4a69a2f083449caf835b4cbffaa2ae90016b4ad19b28aeb6b34f9723b5b2d",
+    "hash": "9a8d8e8e4a1bff045dc0ca422bd1edd6c2d56371b42fa5064139e32c92d1a069"
+  },
+  {
+    "index": 285,
+    "timestamp": "2026-10-22T03:10:32.779Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9a8d8e8e4a1bff045dc0ca422bd1edd6c2d56371b42fa5064139e32c92d1a069",
+    "hash": "5e56ad62e9dec7d073b52c5a6199a9e4d620c28256af7aaa08f13cc9ca512c1b"
+  },
+  {
+    "index": 286,
+    "timestamp": "2026-10-22T03:10:33.022Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5e56ad62e9dec7d073b52c5a6199a9e4d620c28256af7aaa08f13cc9ca512c1b",
+    "hash": "f990ebe4abdab1b855267508a4d6431984085f40e089d7587c3cf2813a5ed4e3"
+  },
+  {
+    "index": 287,
+    "timestamp": "2026-10-22T03:10:38.096Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f990ebe4abdab1b855267508a4d6431984085f40e089d7587c3cf2813a5ed4e3",
+    "hash": "754b6637a3e0e4ea8e779f47e66e8e8b894791a1b804b36c6e637723213b2c64"
+  },
+  {
+    "index": 288,
+    "timestamp": "2026-10-22T03:10:47.343Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "754b6637a3e0e4ea8e779f47e66e8e8b894791a1b804b36c6e637723213b2c64",
+    "hash": "107ee972a8d646502f6ba9b0176bbcad1e2d4e823e197aacc8b2604d068346c5"
+  },
+  {
+    "index": 289,
+    "timestamp": "2026-10-22T03:10:47.946Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 10,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "107ee972a8d646502f6ba9b0176bbcad1e2d4e823e197aacc8b2604d068346c5",
+    "hash": "1ef6cf40dfbb848d2a73dd161e649917e51aae4f5f953e0a35311989eaadf267"
+  },
+  {
+    "index": 290,
+    "timestamp": "2026-10-22T03:10:53.300Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1ef6cf40dfbb848d2a73dd161e649917e51aae4f5f953e0a35311989eaadf267",
+    "hash": "eddc3f3387459258eb5f98a14f2c71e8a0d7672ccb9981ceae0ad80fcb9f4f67"
+  },
+  {
+    "index": 291,
+    "timestamp": "2026-10-22T03:10:57.393Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "eddc3f3387459258eb5f98a14f2c71e8a0d7672ccb9981ceae0ad80fcb9f4f67",
+    "hash": "13c23cfe626a9ad663347a19cbdd2e246e5beaf7f3a2a9a4381174d1bec09772"
+  },
+  {
+    "index": 292,
+    "timestamp": "2026-10-22T03:10:57.988Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "13c23cfe626a9ad663347a19cbdd2e246e5beaf7f3a2a9a4381174d1bec09772",
+    "hash": "ed1adddc3d22b2f9a7bc349196ebf204d0186294bfce1ca3944be8f5dae49a2d"
+  },
+  {
+    "index": 293,
+    "timestamp": "2026-10-22T03:10:58.235Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ed1adddc3d22b2f9a7bc349196ebf204d0186294bfce1ca3944be8f5dae49a2d",
+    "hash": "d9604926f83ef3a7f0ea025e158633cd97f8787e3f36705232f2de1145792205"
+  },
+  {
+    "index": 294,
+    "timestamp": "2026-10-22T03:10:58.237Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d9604926f83ef3a7f0ea025e158633cd97f8787e3f36705232f2de1145792205",
+    "hash": "ddaf9301658f0c1833a53dae624b40eb0f729a6330cd2cfa7501251644f2488a"
+  },
+  {
+    "index": 295,
+    "timestamp": "2026-10-22T03:11:02.993Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ddaf9301658f0c1833a53dae624b40eb0f729a6330cd2cfa7501251644f2488a",
+    "hash": "6dfead4d2d3e189e5f83edffe17ec8a915a4fc2520cebf34bf26f717ef65243a"
+  },
+  {
+    "index": 296,
+    "timestamp": "2026-10-22T03:11:02.995Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6dfead4d2d3e189e5f83edffe17ec8a915a4fc2520cebf34bf26f717ef65243a",
+    "hash": "823b19c7c9da13e88f765251b1932283f2d673e6c8b72ea04a669a36d7fbd0db"
+  },
+  {
+    "index": 297,
+    "timestamp": "2026-10-22T03:11:07.935Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 8,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "823b19c7c9da13e88f765251b1932283f2d673e6c8b72ea04a669a36d7fbd0db",
+    "hash": "d6c0fc0bcf657a6fbfb99f82e7a54bc07e81717c17b58562e323f7b39c264812"
+  },
+  {
+    "index": 298,
+    "timestamp": "2026-10-22T03:11:07.937Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d6c0fc0bcf657a6fbfb99f82e7a54bc07e81717c17b58562e323f7b39c264812",
+    "hash": "8a65559b38ea2e10808df3924f86d76d3eded831b21bee3360130c4f15fccacf"
+  },
+  {
+    "index": 299,
+    "timestamp": "2026-10-22T03:11:12.356Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "8a65559b38ea2e10808df3924f86d76d3eded831b21bee3360130c4f15fccacf",
+    "hash": "0afd952572446edd0e369aa2741924df7e071939f510dd7e833fad1fbd8b18d6"
+  },
+  {
+    "index": 300,
+    "timestamp": "2026-10-22T03:11:17.477Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0afd952572446edd0e369aa2741924df7e071939f510dd7e833fad1fbd8b18d6",
+    "hash": "99906cc5713bb2fb820fb580d05b5801c6b7a457fa4a2b04834e65d744b50974"
+  },
+  {
+    "index": 301,
+    "timestamp": "2026-10-22T03:11:18.308Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "99906cc5713bb2fb820fb580d05b5801c6b7a457fa4a2b04834e65d744b50974",
+    "hash": "6b0940f4aeec022b76fd0686c34d554863d54f11280cb25db5071f2e4243d6ed"
+  },
+  {
+    "index": 302,
+    "timestamp": "2026-10-22T03:11:18.310Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6b0940f4aeec022b76fd0686c34d554863d54f11280cb25db5071f2e4243d6ed",
+    "hash": "4a2cae271fa01cc05bd86625a3366be1772e45b536780ee796c90c152524e90c"
+  },
+  {
+    "index": 303,
+    "timestamp": "2026-10-22T03:11:43.671Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 20,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4a2cae271fa01cc05bd86625a3366be1772e45b536780ee796c90c152524e90c",
+    "hash": "b358463d0dab31fd7a88b0bbe8f10e4c6c5ce485df2c266aad2c27de8cca3fd1"
+  },
+  {
+    "index": 304,
+    "timestamp": "2026-10-22T03:11:43.674Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b358463d0dab31fd7a88b0bbe8f10e4c6c5ce485df2c266aad2c27de8cca3fd1",
+    "hash": "c3a97e2c23aa2afe0515c934be22edf35e0f83b20b9a47959affb8171237fbcf"
+  },
+  {
+    "index": 305,
+    "timestamp": "2026-10-22T03:11:43.675Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c3a97e2c23aa2afe0515c934be22edf35e0f83b20b9a47959affb8171237fbcf",
+    "hash": "ba46c3225d5b69899b4b6c415dedc907e66fce2e26b5c3a3962de867b9aa820e"
+  },
+  {
+    "index": 306,
+    "timestamp": "2026-10-22T03:11:43.676Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ba46c3225d5b69899b4b6c415dedc907e66fce2e26b5c3a3962de867b9aa820e",
+    "hash": "442413c8cd6da36c068c2bfa5b9bb6febd9073639b13c231a3258f5bcc39f3b0"
+  },
+  {
+    "index": 307,
+    "timestamp": "2026-10-22T03:11:43.677Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "442413c8cd6da36c068c2bfa5b9bb6febd9073639b13c231a3258f5bcc39f3b0",
+    "hash": "08322bcf8698ae697b498fc2200560ec0f0b9d19720dce560e3d8fbb594d3a2a"
+  },
+  {
+    "index": 308,
+    "timestamp": "2026-10-22T03:11:43.690Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 7,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "08322bcf8698ae697b498fc2200560ec0f0b9d19720dce560e3d8fbb594d3a2a",
+    "hash": "4d8a0229eb04c43e8eec5e2ea0bc451d0f2d912a4dbe7101b5e1b4b8778c8a65"
+  },
+  {
+    "index": 309,
+    "timestamp": "2026-10-22T03:11:43.692Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4d8a0229eb04c43e8eec5e2ea0bc451d0f2d912a4dbe7101b5e1b4b8778c8a65",
+    "hash": "6bc071318a1140fefbab60eb2eba6ee94453640e5cab57cbb8e409d27ae4cb94"
+  },
+  {
+    "index": 310,
+    "timestamp": "2026-10-22T03:11:43.867Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6bc071318a1140fefbab60eb2eba6ee94453640e5cab57cbb8e409d27ae4cb94",
+    "hash": "bbe5d5174a0523965f901c8894e664ed98914051cbefea9b2c83171a2a93738c"
+  },
+  {
+    "index": 311,
+    "timestamp": "2026-10-22T03:11:43.869Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "bbe5d5174a0523965f901c8894e664ed98914051cbefea9b2c83171a2a93738c",
+    "hash": "1f4d187882c8a6a9f8699357def07ebf24646df094bbb0de9209e63d552c587b"
+  },
+  {
+    "index": 312,
+    "timestamp": "2026-10-22T03:11:48.068Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 8,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1f4d187882c8a6a9f8699357def07ebf24646df094bbb0de9209e63d552c587b",
+    "hash": "b1fd448401640ba8c78cb4f4ef44412f67bc313c3141777958aa586c5cafda81"
+  },
+  {
+    "index": 313,
+    "timestamp": "2026-10-22T03:11:52.985Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b1fd448401640ba8c78cb4f4ef44412f67bc313c3141777958aa586c5cafda81",
+    "hash": "f4e75222ab2594b77db00d47bbc6ebd0d5d8b25f60836175ebd51d2168dd9963"
+  },
+  {
+    "index": 314,
+    "timestamp": "2026-10-22T03:11:52.987Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 11,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f4e75222ab2594b77db00d47bbc6ebd0d5d8b25f60836175ebd51d2168dd9963",
+    "hash": "c77f956ad77f291ddcb73a7f8a05ae2e0f0ad95e3dd9f7062c9e5807f4d09d56"
+  },
+  {
+    "index": 315,
+    "timestamp": "2026-10-22T03:11:57.884Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c77f956ad77f291ddcb73a7f8a05ae2e0f0ad95e3dd9f7062c9e5807f4d09d56",
+    "hash": "72f05982813b1463bfd8e9eb375afc6ad766fd3b57b4de19c637d99e01a4cef5"
+  },
+  {
+    "index": 316,
+    "timestamp": "2026-10-22T03:12:04.050Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "72f05982813b1463bfd8e9eb375afc6ad766fd3b57b4de19c637d99e01a4cef5",
+    "hash": "f702bbb035e876ce37da28d7cf1d211ab59653aeb26b57c5f11a1f815b86b74b"
+  },
+  {
+    "index": 317,
+    "timestamp": "2026-10-22T03:12:10.082Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 16,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f702bbb035e876ce37da28d7cf1d211ab59653aeb26b57c5f11a1f815b86b74b",
+    "hash": "fbe06587885b6f1718809b0b4a01d6e299e52ef2c446c98af0c6eb082617254d"
+  },
+  {
+    "index": 318,
+    "timestamp": "2026-10-22T03:12:10.084Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fbe06587885b6f1718809b0b4a01d6e299e52ef2c446c98af0c6eb082617254d",
+    "hash": "40eb73f36929c2029da643ea808c61266da8cf7a12597028e29f5015798c6201"
+  },
+  {
+    "index": 319,
+    "timestamp": "2026-10-22T03:12:18.356Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "40eb73f36929c2029da643ea808c61266da8cf7a12597028e29f5015798c6201",
+    "hash": "7182b3849bc18947d611e4b7a65a5e95f788570ad8076a6e51ec46c63c7e44ad"
+  },
+  {
+    "index": 320,
+    "timestamp": "2026-10-22T03:12:53.342Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 16,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7182b3849bc18947d611e4b7a65a5e95f788570ad8076a6e51ec46c63c7e44ad",
+    "hash": "6e2619c4bdd1fe6fccc3b7c2ec230cd9135f2beac54ff8badbe6cdab451cbc6e"
+  },
+  {
+    "index": 321,
+    "timestamp": "2026-10-22T03:12:53.344Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6e2619c4bdd1fe6fccc3b7c2ec230cd9135f2beac54ff8badbe6cdab451cbc6e",
+    "hash": "f3f54bc2aed65c1c201a9f55cf0ac6d8ab6d6c9808e0c4bec69ec203d6ef26d8"
+  },
+  {
+    "index": 322,
+    "timestamp": "2026-10-22T03:12:53.348Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f3f54bc2aed65c1c201a9f55cf0ac6d8ab6d6c9808e0c4bec69ec203d6ef26d8",
+    "hash": "811e380c72e374d785ae3b3f8179d1712a5c7718b8752b39f457ecf336d574d5"
+  },
+  {
+    "index": 323,
+    "timestamp": "2026-10-22T03:12:53.542Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 14,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "811e380c72e374d785ae3b3f8179d1712a5c7718b8752b39f457ecf336d574d5",
+    "hash": "d7539ffb9d6d759edc9586c8a8dd1170a03a59208f6d00a1f0f520251148049c"
+  },
+  {
+    "index": 324,
+    "timestamp": "2026-10-22T03:12:53.544Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 21,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d7539ffb9d6d759edc9586c8a8dd1170a03a59208f6d00a1f0f520251148049c",
+    "hash": "74b53d0fa3c198bc7b3a9c842e09426444d32b3b3ae945de25e5d28f1e75f80b"
+  },
+  {
+    "index": 325,
+    "timestamp": "2026-10-22T03:12:53.545Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "74b53d0fa3c198bc7b3a9c842e09426444d32b3b3ae945de25e5d28f1e75f80b",
+    "hash": "9eb432062fe2ad7c2036cd9ec4fd0f8fce172c41a462061f008d2179b4a3abf2"
+  },
+  {
+    "index": 326,
+    "timestamp": "2026-10-22T03:12:53.546Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9eb432062fe2ad7c2036cd9ec4fd0f8fce172c41a462061f008d2179b4a3abf2",
+    "hash": "95d1d8cc1665480d28947613b9c3f7ae62c3c340edd8b94eddc95f265422315c"
+  },
+  {
+    "index": 327,
+    "timestamp": "2026-10-22T03:12:53.546Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "95d1d8cc1665480d28947613b9c3f7ae62c3c340edd8b94eddc95f265422315c",
+    "hash": "12b0f7d83b2ee9e2810134744a8c4cf34867c0486461765ff69a7232ae7d73a4"
+  },
+  {
+    "index": 328,
+    "timestamp": "2026-10-22T03:12:53.547Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "12b0f7d83b2ee9e2810134744a8c4cf34867c0486461765ff69a7232ae7d73a4",
+    "hash": "aaa05ef310f49d42a1059eb6ff114b6c1853f7c4e48a5786f13ef59a6169d06e"
+  },
+  {
+    "index": 329,
+    "timestamp": "2026-10-22T03:13:01.801Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "aaa05ef310f49d42a1059eb6ff114b6c1853f7c4e48a5786f13ef59a6169d06e",
+    "hash": "88e6bcf0591fe236e43fdb4afdab8dc976a95169e2fda3f704dd131b87c23b26"
+  },
+  {
+    "index": 330,
+    "timestamp": "2026-10-22T03:13:02.092Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 7,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "88e6bcf0591fe236e43fdb4afdab8dc976a95169e2fda3f704dd131b87c23b26",
+    "hash": "e346ae1119b08d3d3826f1ac05a856bcbe12f0d25a323137b3def6ecb751e930"
+  },
+  {
+    "index": 331,
+    "timestamp": "2026-10-22T03:13:03.030Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 16,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e346ae1119b08d3d3826f1ac05a856bcbe12f0d25a323137b3def6ecb751e930",
+    "hash": "d9e28783828de56f37dea2d5ac6b09f7438ed30d5f11db0257cc1f1451087030"
+  },
+  {
+    "index": 332,
+    "timestamp": "2026-10-22T03:13:03.033Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d9e28783828de56f37dea2d5ac6b09f7438ed30d5f11db0257cc1f1451087030",
+    "hash": "4fc689c449476ff5d2f96947672d32bfe8f7572eba582e35425c0a59ad9cd75a"
+  },
+  {
+    "index": 333,
+    "timestamp": "2026-10-22T03:13:08.043Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4fc689c449476ff5d2f96947672d32bfe8f7572eba582e35425c0a59ad9cd75a",
+    "hash": "5ec5992521e7449387662da3f27ec9beae6b0bc79bd24df7fab33f6e501e9b2b"
+  },
+  {
+    "index": 334,
+    "timestamp": "2026-10-22T03:13:12.373Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 20,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5ec5992521e7449387662da3f27ec9beae6b0bc79bd24df7fab33f6e501e9b2b",
+    "hash": "61be30d551a089db3790e5ad56894f3c7258273c1094702a1ff9dd256968a5d3"
+  },
+  {
+    "index": 335,
+    "timestamp": "2026-10-22T03:13:13.478Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "61be30d551a089db3790e5ad56894f3c7258273c1094702a1ff9dd256968a5d3",
+    "hash": "c59fd43d09f41429a3811e8d1ee54513cb9bf4547fd58729677eee5a07ff1e9f"
+  },
+  {
+    "index": 336,
+    "timestamp": "2026-10-22T03:13:22.273Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c59fd43d09f41429a3811e8d1ee54513cb9bf4547fd58729677eee5a07ff1e9f",
+    "hash": "9e0e8dc6bff7f5d28f068c3c54823e0529f877156722c7cda148307932f02206"
+  },
+  {
+    "index": 337,
+    "timestamp": "2026-10-22T03:13:22.276Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9e0e8dc6bff7f5d28f068c3c54823e0529f877156722c7cda148307932f02206",
+    "hash": "c2bd0c94936bf1797f12868849f05d5a38b4425f342c82dd3eb7f83fabf11517"
+  },
+  {
+    "index": 338,
+    "timestamp": "2026-10-22T03:13:22.500Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c2bd0c94936bf1797f12868849f05d5a38b4425f342c82dd3eb7f83fabf11517",
+    "hash": "87ee6e83143293aea7823865a3ac243976e02d3ea7abf3c0e84542f3f05a7986"
+  },
+  {
+    "index": 339,
+    "timestamp": "2026-10-22T03:13:27.491Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "87ee6e83143293aea7823865a3ac243976e02d3ea7abf3c0e84542f3f05a7986",
+    "hash": "91c814a459c9cf33e95ba06a96f8371a446061ab88de2655f7cd54a358c8bcc9"
+  },
+  {
+    "index": 340,
+    "timestamp": "2026-10-22T03:13:27.818Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "91c814a459c9cf33e95ba06a96f8371a446061ab88de2655f7cd54a358c8bcc9",
+    "hash": "6155c4e7627e86fac35fe3df0b6d4c5721ea4650aae71e24d6be69be11e5b271"
+  },
+  {
+    "index": 341,
+    "timestamp": "2026-10-22T03:13:28.041Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "6155c4e7627e86fac35fe3df0b6d4c5721ea4650aae71e24d6be69be11e5b271",
+    "hash": "64d92042f59d669ce3693ae1483a9c7896a846a8cb0ff3027e2be59f9963ca8a"
+  },
+  {
+    "index": 342,
+    "timestamp": "2026-10-22T03:13:28.044Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "64d92042f59d669ce3693ae1483a9c7896a846a8cb0ff3027e2be59f9963ca8a",
+    "hash": "e93b54be4793c35225a4205f22d9747cb6c97f3f013605e1df7f5cdaa6d7068e"
+  },
+  {
+    "index": 343,
+    "timestamp": "2026-10-22T03:13:37.835Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e93b54be4793c35225a4205f22d9747cb6c97f3f013605e1df7f5cdaa6d7068e",
+    "hash": "47b8fa7da6522e7af751397e68dfb282f059589c25ad00086609e2b8ece8b770"
+  },
+  {
+    "index": 344,
+    "timestamp": "2026-10-22T03:15:33.140Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "47b8fa7da6522e7af751397e68dfb282f059589c25ad00086609e2b8ece8b770",
+    "hash": "5166cd709773f886a45cc99c9a8483df5ab6231a24be6225799255f52febf01e"
+  },
+  {
+    "index": 345,
+    "timestamp": "2026-10-22T03:15:33.146Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5166cd709773f886a45cc99c9a8483df5ab6231a24be6225799255f52febf01e",
+    "hash": "380c68d0e16baca89d7808eef589fec663dbdbbc446277783c72eabe111f753e"
+  },
+  {
+    "index": 346,
+    "timestamp": "2026-10-22T03:15:33.147Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 18,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "380c68d0e16baca89d7808eef589fec663dbdbbc446277783c72eabe111f753e",
+    "hash": "92f10e059288f6e453677bb3474863ddcd9bdaec8ccdd1511e804b44ef82bbd8"
+  },
+  {
+    "index": 347,
+    "timestamp": "2026-10-22T03:15:33.150Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 8,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "92f10e059288f6e453677bb3474863ddcd9bdaec8ccdd1511e804b44ef82bbd8",
+    "hash": "c57a315621b0fe77311bad393372b84a3e90e7f06d361690c4dce3c446556138"
+  },
+  {
+    "index": 348,
+    "timestamp": "2026-10-22T03:15:33.162Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c57a315621b0fe77311bad393372b84a3e90e7f06d361690c4dce3c446556138",
+    "hash": "1cd2867834f0a81cacf3d5e65d5465a536984073b04bb84d679db0aee0b413ab"
+  },
+  {
+    "index": 349,
+    "timestamp": "2026-10-22T03:15:33.165Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "1cd2867834f0a81cacf3d5e65d5465a536984073b04bb84d679db0aee0b413ab",
+    "hash": "7d576a89a5910aca428c40eb212923e7e0fd7dcf2b70f5617c083141b689e44d"
+  },
+  {
+    "index": 350,
+    "timestamp": "2026-10-22T03:15:33.166Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 24,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7d576a89a5910aca428c40eb212923e7e0fd7dcf2b70f5617c083141b689e44d",
+    "hash": "3defea643b28fd17c52339380fb621023e75882b63db03a4e73eb7a36f84559d"
+  },
+  {
+    "index": 351,
+    "timestamp": "2026-10-22T03:15:33.167Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 10,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3defea643b28fd17c52339380fb621023e75882b63db03a4e73eb7a36f84559d",
+    "hash": "a97ce6d376b5ca8b79cfd9fb2f00eb912454e673998928193a78427e08c96e13"
+  },
+  {
+    "index": 352,
+    "timestamp": "2026-10-22T03:15:33.170Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "a97ce6d376b5ca8b79cfd9fb2f00eb912454e673998928193a78427e08c96e13",
+    "hash": "d0713c141b8d3983fe647e523b5cea74a79ec1516df2ec31309e54743060a379"
+  },
+  {
+    "index": 353,
+    "timestamp": "2026-10-22T03:15:33.285Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d0713c141b8d3983fe647e523b5cea74a79ec1516df2ec31309e54743060a379",
+    "hash": "984a9e90f7910bbd4b73553623f2a33bf07e941bf2d0c1900c9f239d738d6845"
+  },
+  {
+    "index": 354,
+    "timestamp": "2026-10-22T03:15:41.780Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "984a9e90f7910bbd4b73553623f2a33bf07e941bf2d0c1900c9f239d738d6845",
+    "hash": "e8ea18a696c783222351f3171bac5d3d132654a176ffc8c55ac569f6cee3455c"
+  },
+  {
+    "index": 355,
+    "timestamp": "2026-10-22T03:15:41.784Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 12,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e8ea18a696c783222351f3171bac5d3d132654a176ffc8c55ac569f6cee3455c",
+    "hash": "f9f11e562eafa411b340c25797c45590341a0d2a242bfb291c573307e94dd177"
+  },
+  {
+    "index": 356,
+    "timestamp": "2026-10-22T03:15:41.786Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 13,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f9f11e562eafa411b340c25797c45590341a0d2a242bfb291c573307e94dd177",
+    "hash": "9cf6f8237f7a67aeb1d133b86d5e29286438b258fdc1b6fb505da3cd5b2c8238"
+  },
+  {
+    "index": 357,
+    "timestamp": "2026-10-22T03:15:41.788Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "9cf6f8237f7a67aeb1d133b86d5e29286438b258fdc1b6fb505da3cd5b2c8238",
+    "hash": "f557b48297b4242f1569779e25b1a47ad32d2efcdbbe90ce5ecef36f3f285225"
+  },
+  {
+    "index": 358,
+    "timestamp": "2026-10-22T03:15:41.789Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f557b48297b4242f1569779e25b1a47ad32d2efcdbbe90ce5ecef36f3f285225",
+    "hash": "94773325b8a5396c1ed9d046981388a5b9002358fc72d33365ba7d51bbd10a72"
+  },
+  {
+    "index": 359,
+    "timestamp": "2026-10-22T03:15:42.064Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "94773325b8a5396c1ed9d046981388a5b9002358fc72d33365ba7d51bbd10a72",
+    "hash": "0c7af35786383ddc88f3670b0699161a8c22e2b42ffa99df1ed14ebffca41ed9"
+  },
+  {
+    "index": 360,
+    "timestamp": "2026-10-22T03:15:43.221Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 23,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "0c7af35786383ddc88f3670b0699161a8c22e2b42ffa99df1ed14ebffca41ed9",
+    "hash": "80d857e587de6a228cb1af543d4a14829fa9da30db20bc9d93bf4dab307f2c68"
+  },
+  {
+    "index": 361,
+    "timestamp": "2026-10-22T03:15:43.224Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 28,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "80d857e587de6a228cb1af543d4a14829fa9da30db20bc9d93bf4dab307f2c68",
+    "hash": "7b3946f1b81a6e8e149ce3e8af19f1f065f5794edca6a30430b88c710dc457c4"
+  },
+  {
+    "index": 362,
+    "timestamp": "2026-10-22T03:19:01.984Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7b3946f1b81a6e8e149ce3e8af19f1f065f5794edca6a30430b88c710dc457c4",
+    "hash": "dcb293052692ee8d5b07485da0863365464bb56c2403b9661968631eed1ce6f4"
+  },
+  {
+    "index": 363,
+    "timestamp": "2026-10-22T03:19:01.990Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "dcb293052692ee8d5b07485da0863365464bb56c2403b9661968631eed1ce6f4",
+    "hash": "05d507de983b13ee4871d0e527e32f8f08751a296a764d3e675614871c6ae6a5"
+  },
+  {
+    "index": 364,
+    "timestamp": "2026-10-22T03:19:01.993Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "05d507de983b13ee4871d0e527e32f8f08751a296a764d3e675614871c6ae6a5",
+    "hash": "e546bc1234571b4d32f4c0595b4e68c6d546be085568898ea2889cde0c3f7a66"
+  },
+  {
+    "index": 365,
+    "timestamp": "2026-10-22T03:19:01.997Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e546bc1234571b4d32f4c0595b4e68c6d546be085568898ea2889cde0c3f7a66",
+    "hash": "105fb3c3c4b2d9f2f317773cf7e5ed7948ce53944fbbfd6eeb3854bd7ee4295e"
+  },
+  {
+    "index": 366,
+    "timestamp": "2026-10-22T03:19:02.001Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 24,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "105fb3c3c4b2d9f2f317773cf7e5ed7948ce53944fbbfd6eeb3854bd7ee4295e",
+    "hash": "7559a95ebaabb419a6fea7ccb2d3261df9af36e2b18474bdea7939f1741c36cf"
+  },
+  {
+    "index": 367,
+    "timestamp": "2026-10-22T03:19:02.011Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7559a95ebaabb419a6fea7ccb2d3261df9af36e2b18474bdea7939f1741c36cf",
+    "hash": "29132d772455792c55a802727da9f212dc1b88e7074af07ad2be4d6e8951a22d"
+  },
+  {
+    "index": 368,
+    "timestamp": "2026-10-22T03:19:02.012Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "29132d772455792c55a802727da9f212dc1b88e7074af07ad2be4d6e8951a22d",
+    "hash": "87c4cacebf541c988441beb2cf33d2c2d06a70370a20ccb3dcc8ebc24cc92447"
+  },
+  {
+    "index": 369,
+    "timestamp": "2026-10-22T03:19:02.014Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "87c4cacebf541c988441beb2cf33d2c2d06a70370a20ccb3dcc8ebc24cc92447",
+    "hash": "c86bd7b9b31b16e44815f376e8c278b4a7951c5d149575ba9f0e1a5789138d3f"
+  },
+  {
+    "index": 370,
+    "timestamp": "2026-10-22T03:19:02.015Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c86bd7b9b31b16e44815f376e8c278b4a7951c5d149575ba9f0e1a5789138d3f",
+    "hash": "7f6f60a3d8cde9e252c419c11484fe654794f62f94dc344b846b2ea92e2d81f5"
+  },
+  {
+    "index": 371,
+    "timestamp": "2026-10-22T03:19:02.047Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 26,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7f6f60a3d8cde9e252c419c11484fe654794f62f94dc344b846b2ea92e2d81f5",
+    "hash": "02c45f78d5e0159bc5f607c1cc3ca16b86a0282d2e0cbe01227763b486871c9d"
+  },
+  {
+    "index": 372,
+    "timestamp": "2026-10-22T03:19:02.048Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "02c45f78d5e0159bc5f607c1cc3ca16b86a0282d2e0cbe01227763b486871c9d",
+    "hash": "215aafb5a2fdd2546d301371559b82c8df971c45de8adc385a1b6e3ea642b9fb"
+  },
+  {
+    "index": 373,
+    "timestamp": "2026-10-22T03:19:02.182Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "215aafb5a2fdd2546d301371559b82c8df971c45de8adc385a1b6e3ea642b9fb",
+    "hash": "bbf2fdbdf77c9d71f305066a38c318ad6b08b9050edb4b2d4c950cf02a86bc63"
+  },
+  {
+    "index": 374,
+    "timestamp": "2026-10-22T03:19:02.185Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "bbf2fdbdf77c9d71f305066a38c318ad6b08b9050edb4b2d4c950cf02a86bc63",
+    "hash": "56e136e58e9e1bb7695b6c39be5098ea8bd2d06140fe16ecc261befb84477d1e"
+  },
+  {
+    "index": 375,
+    "timestamp": "2026-10-22T03:19:02.187Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 17,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "56e136e58e9e1bb7695b6c39be5098ea8bd2d06140fe16ecc261befb84477d1e",
+    "hash": "ed3c151b208f25b0072d4a3a86154cfc469d5e5b21fa309f0c32cd1bc95c3512"
+  },
+  {
+    "index": 376,
+    "timestamp": "2026-10-22T03:19:02.188Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 21,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "ed3c151b208f25b0072d4a3a86154cfc469d5e5b21fa309f0c32cd1bc95c3512",
+    "hash": "f795c72ae54f6f007509959b3a7505e06c598826de01d55009ef27b1f03ba83a"
+  },
+  {
+    "index": 377,
+    "timestamp": "2026-10-22T03:19:02.193Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 27,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "f795c72ae54f6f007509959b3a7505e06c598826de01d55009ef27b1f03ba83a",
+    "hash": "eff491ef217e69024c1ca733957d45b861fe597e523a29634f95ea77c8f41b0f"
+  },
+  {
+    "index": 378,
+    "timestamp": "2026-10-22T03:19:02.196Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "eff491ef217e69024c1ca733957d45b861fe597e523a29634f95ea77c8f41b0f",
+    "hash": "73fbd86bd35ed9153b0981d5cb67013bd7537ba169d4e9f322a97565eb8727d0"
+  },
+  {
+    "index": 379,
+    "timestamp": "2026-10-22T03:19:02.197Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "73fbd86bd35ed9153b0981d5cb67013bd7537ba169d4e9f322a97565eb8727d0",
+    "hash": "177d28596d1bfe45dce2dbba268cb505406e95ed77840afa5f9266992b3e1e0c"
+  },
+  {
+    "index": 380,
+    "timestamp": "2026-10-22T03:19:02.198Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "177d28596d1bfe45dce2dbba268cb505406e95ed77840afa5f9266992b3e1e0c",
+    "hash": "553da6233af5763c0c53fdb7779519afa817dd76536d1fdeb6125b221b39dad4"
+  },
+  {
+    "index": 381,
+    "timestamp": "2026-10-22T03:19:02.200Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 7,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "553da6233af5763c0c53fdb7779519afa817dd76536d1fdeb6125b221b39dad4",
+    "hash": "e91b697bc647a5a8c0ff16663c2dcbd435d44004278c22dc20f317bb7a60dd0e"
+  },
+  {
+    "index": 382,
+    "timestamp": "2026-10-22T03:19:02.202Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e91b697bc647a5a8c0ff16663c2dcbd435d44004278c22dc20f317bb7a60dd0e",
+    "hash": "b02c16296133e41acd3099963049610156e41e0e462905a648b3d9c80a1b4397"
+  },
+  {
+    "index": 383,
+    "timestamp": "2026-10-22T03:19:02.203Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 22,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b02c16296133e41acd3099963049610156e41e0e462905a648b3d9c80a1b4397",
+    "hash": "81c6e8d911c1ef4cabf3835119dced748ce0d416bbf581f916e7a633a6ea2f5f"
+  },
+  {
+    "index": 384,
+    "timestamp": "2026-10-22T03:19:02.220Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "81c6e8d911c1ef4cabf3835119dced748ce0d416bbf581f916e7a633a6ea2f5f",
+    "hash": "192403c9b6bdd842e7a453c70d5ede873070b6d259dee2a56692afecb5958d8e"
+  },
+  {
+    "index": 385,
+    "timestamp": "2026-10-22T03:19:02.249Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "192403c9b6bdd842e7a453c70d5ede873070b6d259dee2a56692afecb5958d8e",
+    "hash": "e01b2e65ee9d6487f5e0f798aa06278bf7883b649b44c781f4975683b88d755f"
+  },
+  {
+    "index": 386,
+    "timestamp": "2026-10-22T03:20:21.921Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e01b2e65ee9d6487f5e0f798aa06278bf7883b649b44c781f4975683b88d755f",
+    "hash": "4ba287519b2fc950c58b9237e1d404e773470cc108d828d7c4099568ff642867"
+  },
+  {
+    "index": 387,
+    "timestamp": "2026-10-22T03:20:21.924Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4ba287519b2fc950c58b9237e1d404e773470cc108d828d7c4099568ff642867",
+    "hash": "c452638d8e128eee5545411f3c3e9e5239292c968448b2d3a0c90988131875d4"
+  },
+  {
+    "index": 388,
+    "timestamp": "2026-10-22T03:20:22.114Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 9,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "c452638d8e128eee5545411f3c3e9e5239292c968448b2d3a0c90988131875d4",
+    "hash": "fcb4729e2356bbe746cd9b1105ac732d6f6329812f600ddbbc3866af280126f7"
+  },
+  {
+    "index": 389,
+    "timestamp": "2026-10-22T03:20:22.117Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "fcb4729e2356bbe746cd9b1105ac732d6f6329812f600ddbbc3866af280126f7",
+    "hash": "e9a114185548c8a45fbed3cc697b2328f84a94e6fb8b7530aeca9c5336471d1d"
+  },
+  {
+    "index": 390,
+    "timestamp": "2026-10-22T03:20:22.308Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e9a114185548c8a45fbed3cc697b2328f84a94e6fb8b7530aeca9c5336471d1d",
+    "hash": "5a335d8110ecfc6019bd1a2fc15410fc756e2a98200c93734047bc64d5f8d5a2"
+  },
+  {
+    "index": 391,
+    "timestamp": "2026-10-22T03:20:22.311Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "5a335d8110ecfc6019bd1a2fc15410fc756e2a98200c93734047bc64d5f8d5a2",
+    "hash": "e8a19758354a1fac06e42180a85ae52fbdaa1460953411459395edbdc2ab28a4"
+  },
+  {
+    "index": 392,
+    "timestamp": "2026-10-22T03:20:31.587Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "e8a19758354a1fac06e42180a85ae52fbdaa1460953411459395edbdc2ab28a4",
+    "hash": "b4ac534d7e3adecd66fc581c2becfd26e5fe97405e31772a7f3920456ae8ca4c"
+  },
+  {
+    "index": 393,
+    "timestamp": "2026-10-22T03:20:31.592Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "b4ac534d7e3adecd66fc581c2becfd26e5fe97405e31772a7f3920456ae8ca4c",
+    "hash": "4860e045025fbcc41172a738833001fcc73a471657dd7823a423180d71e2bf89"
+  },
+  {
+    "index": 394,
+    "timestamp": "2026-10-22T03:20:31.596Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "4860e045025fbcc41172a738833001fcc73a471657dd7823a423180d71e2bf89",
+    "hash": "002411832ba5c0e45528c301727548f4dbc138b118dad1814e3ec8197b0cf14d"
+  },
+  {
+    "index": 395,
+    "timestamp": "2026-10-22T03:20:31.600Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "002411832ba5c0e45528c301727548f4dbc138b118dad1814e3ec8197b0cf14d",
+    "hash": "37a98e5f6c2a3b29cb35fefa72269e4f12a83a44d32a16deee49b649d34bdd26"
+  },
+  {
+    "index": 396,
+    "timestamp": "2026-10-22T03:20:31.606Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "37a98e5f6c2a3b29cb35fefa72269e4f12a83a44d32a16deee49b649d34bdd26",
+    "hash": "3379f0918f2824d0c346b4388e9adbb42b92d98405e6ef009fe086d5258d93b9"
+  },
+  {
+    "index": 397,
+    "timestamp": "2026-10-22T03:20:31.607Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "3379f0918f2824d0c346b4388e9adbb42b92d98405e6ef009fe086d5258d93b9",
+    "hash": "d4d399b5aaba1beeffbdc0dc01377590f3dd1f989a94a6156263d76e5527531e"
+  },
+  {
+    "index": 398,
+    "timestamp": "2026-10-22T03:20:31.609Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0001-AAAA",
+      "reason": "speed",
+      "speedKmh": 25,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "d4d399b5aaba1beeffbdc0dc01377590f3dd1f989a94a6156263d76e5527531e",
+    "hash": "7b39ba65bf39444a25d0b270d97efb0be8e04b7a11dc4c3c7118a8253cf7b501"
+  },
+  {
+    "index": 399,
+    "timestamp": "2026-10-22T03:20:31.612Z",
+    "event": {
+      "type": "ACCESS_BLOCKED",
+      "tagId": "E200-0002-BBBB",
+      "reason": "speed",
+      "speedKmh": 11,
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "7b39ba65bf39444a25d0b270d97efb0be8e04b7a11dc4c3c7118a8253cf7b501",
+    "hash": "53ed9f01619a9d9bf622f3753e0749aa6486a24331f9d2a086c5be477e09b0f0"
+  },
+  {
+    "index": 400,
+    "timestamp": "2026-10-22T03:20:31.614Z",
+    "event": {
+      "type": "ACCESS_DENIED",
+      "tagId": "E200-9999-ZZZZ",
+      "reason": "unregistered",
+      "deviceId": "esp32-001"
+    },
+    "prevHash": "53ed9f01619a9d9bf622f3753e0749aa6486a24331f9d2a086c5be477e09b0f0",
+    "hash": "dc2fa683546a81446833a60465c09ced1c2b95e660bfc8d9581e5a2afa2b8f9f"
+  }
+]
