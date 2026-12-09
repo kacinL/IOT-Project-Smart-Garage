@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\ASUS TUF\\OneDrive\\Documents\\GitHub\\IOT-Project-Smart-Garage\\contracts\\EnergyData.sol": {
+      "lastModificationDate": 1795056389108,
+      "contentHash": "ecd5a87ee9d370294355e4b63e8d8e43",
+      "sourceName": "contracts/EnergyData.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "EnergyData"
+      ]
+    }
+  }
+}
