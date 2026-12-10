@@ -1,35 +1,31 @@
-const { getEnergyContract } = require("../src/contractClient");
+const { getGarageContract } = require("../src/contractClient");
+const { EVENT } = require("../src/garageState");
 
 async function main() {
-  const { contract, provider } = getEnergyContract();
+  const { contract, provider } = getGarageContract();
 
   const net = await provider.getNetwork();
   console.log("🌐 chainId:", net.chainId);
   console.log("✅ Contract:", contract.address);
+  console.log("🧱 Block:", await provider.getBlockNumber());
 
-  const code = await provider.getCode(contract.address);
-  console.log("📦 Code length:", code.length);
+  const count = (await contract.getCount()).toNumber();
+  const vehicles = (await contract.vehicleCount()).toNumber();
+  const capacity = (await contract.capacity()).toNumber();
+  console.log("📊 getCount() (jumlah record):", count);
+  console.log(`🚗 vehicleCount: ${vehicles}/${capacity}`);
 
-  const block = await provider.getBlockNumber();
-  console.log("🧱 Block:", block);
-
-  const countBN = await contract.getCount();
-  const count = countBN.toNumber();
-  console.log("📊 getCount():", count);
-
-  if (count === 0) {
-    console.log("ℹ️ No records yet.");
-    return;
-  }
+  if (count === 0) return console.log("ℹ️ No records yet.");
 
   const last = count - 1;
-  const rec = await contract.getRecord(last);
-
-  console.log(`📦 getRecord(${last}):`, [
-    rec[0],                 // deviceId
-    rec[1],                 // dataHash
-    rec[2].toString(),      // timestamp as string
-  ]);
+  const [epc, type, detail, ts, vc] = await contract.getRecord(last);
+  console.log(`📦 getRecord(${last}):`, {
+    epc,
+    event: EVENT[type],
+    detail,
+    timestamp: new Date(ts.toNumber() * 1000).toISOString(),
+    vehicleCountAfter: vc.toNumber(),
+  });
 }
 
 main().catch((e) => {

@@ -1,10 +1,10 @@
 {
   "_format": "hh-sol-cache-2",
   "files": {
-    "C:\\Users\\ASUS TUF\\OneDrive\\Documents\\GitHub\\IOT-Project-Smart-Garage\\contracts\\EnergyData.sol": {
-      "lastModificationDate": 1795056389108,
-      "contentHash": "ecd5a87ee9d370294355e4b63e8d8e43",
-      "sourceName": "contracts/EnergyData.sol",
+    "/Users/rickylausudirman/Downloads/IOT-Project-Smart-Garage-updated/contracts/GarageLog.sol": {
+      "lastModificationDate": 1796825347612,
+      "contentHash": "3b81b056df629bc8ff204519942e5737",
+      "sourceName": "contracts/GarageLog.sol",
       "solcConfig": {
         "version": "0.8.20",
         "settings": {
@@ -34,7 +34,7 @@
         "^0.8.20"
       ],
       "artifacts": [
-        "EnergyData"
+        "GarageLog"
       ]
     }
   }
