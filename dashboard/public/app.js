@@ -67,6 +67,17 @@ function vehicleText(id) {
   return v ? `${v.plate} (${v.owner})` : "tidak terdaftar";
 }
 
+// Status integritas dari server (/verify): VALID | TAMPERED | NO_DATA
+const INTEGRITY = {
+  VALID: ["✔ VALID", "ok"],
+  TAMPERED: ["✖ DIUBAH", "err"],
+  NO_DATA: ["? tidak ada data", "muted"],
+};
+function integrityCell(status) {
+  const [label, cls] = INTEGRITY[status] || ["-", "muted"];
+  return `<span class="${cls}">${label}</span>`;
+}
+
 function showError(msg) {
   const el = document.getElementById("chainError");
   el.style.display = "block";
@@ -141,6 +152,7 @@ async function refreshChain() {
           detail: a[3],
           ts: a[4].toNumber(),
           vehicleCount: a[5].toNumber(),
+          dataHash: a[6],
           txHash: ev.transactionHash,
         };
       }
@@ -178,19 +190,26 @@ async function refreshChain() {
 
     if (count === 0) {
       const tr = document.createElement("tr");
-      tr.innerHTML = `<td colspan="5" class="muted">Belum ada record di blockchain.</td>`;
+      tr.innerHTML = `<td colspan="7" class="muted">Belum ada record di blockchain.</td>`;
       tbody.appendChild(tr);
       return;
     }
 
     const start = Math.max(0, count - MAX_ROWS);
 
+    // Verifikasi hash: server menghitung ulang SHA-256 pesan asli dan membandingkan dengan hash on-chain
+    let verify = {};
+    try {
+      const r = await fetch("/verify", { cache: "no-store" });
+      if (r.ok) verify = (await r.json()).status || {};
+    } catch {}
+
     for (let i = count - 1; i >= start; i--) {
       let rec = records[i];
       if (!rec) {
         // Belum terpindai lewat event (mis. baru saja ditambang): baca langsung
-        const [epc, type, detail, ts, vc] = await contract.getRecord(i);
-        rec = { epc, event: EVENT[type], detail, ts: ts.toNumber(), vehicleCount: vc.toNumber(), txHash: null };
+        const [epc, type, detail, ts, vc, dh] = await contract.getRecord(i);
+        rec = { epc, event: EVENT[type], detail, ts: ts.toNumber(), vehicleCount: vc.toNumber(), dataHash: dh, txHash: null };
       }
 
       const tr = document.createElement("tr");
@@ -203,6 +222,8 @@ async function refreshChain() {
           <span class="muted">${esc(rec.detail || "-")} · jumlah: ${rec.vehicleCount}</span>
         </td>
         <td class="hash" title="${esc(rec.txHash || "")}">${shortHash(rec.txHash)}</td>
+        <td class="hash" title="${esc(rec.dataHash || "")}">${shortHash(rec.dataHash)}</td>
+        <td>${integrityCell(verify[i])}</td>
         <td>${esc(fmtTime(rec.ts * 1000))}</td>
       `;
       tbody.appendChild(tr);
