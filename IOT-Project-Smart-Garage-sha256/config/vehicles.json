@@ -1,5 +1,0 @@
-[
-  { "epc": "E200-0001-AAAA", "vin": "MHFXX0000TEST0001", "plate": "B 1001 AAA", "owner": "Mobil 1" },
-  { "epc": "E200-0002-BBBB", "vin": "MHFXX0000TEST0002", "plate": "B 1002 BBB", "owner": "Mobil 2" },
-  { "epc": "E200-0003-CCCC", "vin": "MHFXX0000TEST0003", "plate": "B 1003 CCC", "owner": "Mobil 3" }
-]
