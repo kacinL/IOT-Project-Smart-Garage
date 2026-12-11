@@ -24,7 +24,7 @@ async function readAllRecords(contract) {
   const count = (await contract.getCount()).toNumber();
   const records = [];
   for (let i = 0; i < count; i++) {
-    const [epc, type, detail, ts, vehicleCount] = await contract.getRecord(i);
+    const [epc, type, detail, ts, vehicleCount, dataHash] = await contract.getRecord(i);
     records.push({
       index: i,
       epc,
@@ -32,6 +32,7 @@ async function readAllRecords(contract) {
       detail,
       timestamp: ts.toNumber(),
       vehicleCount: vehicleCount.toNumber(),
+      dataHash,
     });
   }
   return records;
