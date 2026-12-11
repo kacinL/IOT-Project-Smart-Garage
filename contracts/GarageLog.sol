@@ -22,6 +22,7 @@ contract GarageLog {
         string detail;
         uint256 timestamp;
         uint256 vehicleCount; // jumlah kendaraan SETELAH event ini
+        bytes32 dataHash;     // SHA-256 dari pesan MQTT asli yang memicu event ini
     }
 
     address public owner;
@@ -35,7 +36,8 @@ contract GarageLog {
         EventType eventType,
         string detail,
         uint256 timestamp,
-        uint256 vehicleCount
+        uint256 vehicleCount,
+        bytes32 dataHash
     );
 
     modifier onlyOwner() {
@@ -52,7 +54,8 @@ contract GarageLog {
     function logEvent(
         string calldata epc,
         EventType eventType,
-        string calldata detail
+        string calldata detail,
+        bytes32 dataHash
     ) external onlyOwner returns (uint256 index) {
         if (eventType == EventType.ENTRY) {
             require(vehicleCount < capacity, "Garage full");
@@ -63,18 +66,18 @@ contract GarageLog {
         }
 
         index = records.length;
-        records.push(Record(epc, eventType, detail, block.timestamp, vehicleCount));
-        emit GarageEvent(index, epc, eventType, detail, block.timestamp, vehicleCount);
+        records.push(Record(epc, eventType, detail, block.timestamp, vehicleCount, dataHash));
+        emit GarageEvent(index, epc, eventType, detail, block.timestamp, vehicleCount, dataHash);
     }
 
     function getRecord(uint256 index)
         external
         view
-        returns (string memory, uint8, string memory, uint256, uint256)
+        returns (string memory, uint8, string memory, uint256, uint256, bytes32)
     {
         require(index < records.length, "Index out of range");
         Record storage r = records[index];
-        return (r.epc, uint8(r.eventType), r.detail, r.timestamp, r.vehicleCount);
+        return (r.epc, uint8(r.eventType), r.detail, r.timestamp, r.vehicleCount, r.dataHash);
     }
 
     function getCount() external view returns (uint256) {
