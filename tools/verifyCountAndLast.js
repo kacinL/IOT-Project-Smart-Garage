@@ -18,13 +18,14 @@ async function main() {
   if (count === 0) return console.log("ℹ️ No records yet.");
 
   const last = count - 1;
-  const [epc, type, detail, ts, vc] = await contract.getRecord(last);
+  const [epc, type, detail, ts, vc, dataHash] = await contract.getRecord(last);
   console.log(`📦 getRecord(${last}):`, {
     epc,
     event: EVENT[type],
     detail,
     timestamp: new Date(ts.toNumber() * 1000).toISOString(),
     vehicleCountAfter: vc.toNumber(),
+    dataHash,
   });
 }
 
