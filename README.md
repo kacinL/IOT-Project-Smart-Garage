@@ -29,6 +29,15 @@ npx hardhat compile
 
 Cek cepat: `node tools/verifyCountAndLast.js`
 
+## Integritas data (SHA-256)
+
+- `processor.js` menghitung SHA-256 dari teks pesan MQTT yang diterima, lalu menyimpannya di blockchain sebagai `dataHash` (argumen ke-4 `logEvent`).
+- Pesan asli disimpan di `data/messages.jsonl` (off-chain, per nomor record). File ini dibuat otomatis dan tidak ikut git.
+- `GET /verify` pada server dashboard menghitung ulang hash dan membandingkannya dengan hash di blockchain. Hasil: VALID, TAMPERED, atau NO_DATA. Dashboard menampilkannya di kolom Integritas.
+- Uji otomatis: `node tools/tamperTest.js`
+- Simulasi data dimodifikasi: `node tools/tamperTest.js --corrupt 3`, lihat dashboard, lalu `node tools/tamperTest.js --restore`.
+- Kontrak berubah (ada parameter `dataHash`), jadi deploy ulang: `npx hardhat run scripts/deploy.js --network localhost`.
+
 Restart `npx hardhat node` mengosongkan chain: deploy ulang, lalu jalankan ulang `processor.js`.
 
 ## Event di blockchain

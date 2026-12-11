@@ -17,6 +17,7 @@ const path = require("path");
 const mqtt = require("mqtt");
 const { getGarageContract } = require("./src/contractClient");
 const { loadVehicles, readAllRecords, replayInside } = require("./src/garageState");
+const { verifyRecords } = require("./src/verify");
 
 const PORT = Number(process.env.PORT || 3000);
 const INDEX = path.join(__dirname, "dashboard", "public", "index.html");
@@ -186,6 +187,12 @@ const server = http.createServer(async (req, res) => {
       const body = JSON.stringify(await buildState());
       res.writeHead(200, { "Content-Type": "application/json", "Cache-Control": "no-store" });
       return res.end(body);
+    }
+    if (req.url === "/verify") {
+      const { contract } = getGarageContract();
+      const result = verifyRecords(await readAllRecords(contract));
+      res.writeHead(200, { "Content-Type": "application/json", "Cache-Control": "no-store" });
+      return res.end(JSON.stringify(result));
     }
     if (req.url === "/contract-ui.json") {
       let body;

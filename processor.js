@@ -8,6 +8,8 @@
 // =====================================================================
 const mqtt = require("mqtt");
 const { getGarageContract } = require("./src/contractClient");
+const { sha256Hex } = require("./src/hash");
+const { saveMessage } = require("./src/messageStore");
 const { EVENT, loadVehicles, readAllRecords, replayInside } = require("./src/garageState");
 
 const BROKER_URL = process.env.BROKER_URL || "mqtt://broker.hivemq.com";
@@ -43,12 +45,18 @@ function enqueue(fn) {
   return p;                    // pemanggil tetap menerima error-nya
 }
 
-function logEvent(epc, type, detail = "") {
+// ctx = { raw, topic, hash }: pesan MQTT asli + SHA-256-nya.
+// Hash ikut disimpan di blockchain (argumen ke-4), pesan asli disimpan di
+// data/messages.jsonl dengan kunci nomor record, supaya bisa diverifikasi ulang.
+function logEvent(epc, type, detail = "", ctx) {
   return enqueue(async () => {
     const { contract } = getGarageContract();
-    const tx = await contract.logEvent(epc, EVENT.indexOf(type), detail); // 3 argumen
+    const tx = await contract.logEvent(epc, EVENT.indexOf(type), detail, ctx.hash);
     const receipt = await tx.wait(1);
-    console.log(`⛓️  [${type}] ${epc} ${detail} | block ${receipt.blockNumber} | tx ${tx.hash.slice(0, 12)}...`);
+    const ev = receipt.events.find((e) => e.event === "GarageEvent");
+    const index = ev.args.index.toNumber();
+    saveMessage({ index, topic: ctx.topic, raw: ctx.raw });
+    console.log(`⛓️  [${type}] ${epc} ${detail} | #${index} | hash ${ctx.hash.slice(0, 12)}... | block ${receipt.blockNumber} | tx ${tx.hash.slice(0, 12)}...`);
   });
 }
 
@@ -76,7 +84,7 @@ async function onTimeout(f) {
   console.log(`⏱️  Timeout (${f.type}, state=${state}) -> alarm`);
   sendCommand({ action: "alarm" });
   try {
-    await logEvent(f.epc, "ERROR", `timeout-${f.type}-${state}`);
+    await logEvent(f.epc, "ERROR", `timeout-${f.type}-${state}`, f.ctx);
   } catch (e) {
     console.error("❌ Gagal mencatat ERROR:", e.message);
   }
@@ -86,13 +94,13 @@ async function onTimeout(f) {
 // ---------------------------------------------------------------------
 // MASUK: RFID terbaca
 // ---------------------------------------------------------------------
-async function handleRfid(m) {
+async function handleRfid(m, ctx) {
   if (state !== "IDLE") return console.log("⏳ Gateway sibuk, RFID diabaikan:", m.epc);
   state = "VALIDATING";
   try {
     const v = byEpc(m.epc);
     if (!v) {
-      await logEvent(m.epc, "DENIED_UNREGISTERED", "tag-not-in-database");
+      await logEvent(m.epc, "DENIED_UNREGISTERED", "tag-not-in-database", ctx);
       console.log("🚫 Tag tidak terdaftar -> pintu tetap tutup");
       return reset();
     }
@@ -100,7 +108,7 @@ async function handleRfid(m) {
     // Garasi muat >1 mobil: tag yang tercatat SUDAH di dalam tidak boleh "masuk" lagi
     // (kalau tidak, jumlah kendaraan bertambah padahal mobilnya sama; bisa jadi tag kloning)
     if (inside.has(m.epc)) {
-      await logEvent(m.epc, "ERROR", "already-inside");
+      await logEvent(m.epc, "ERROR", "already-inside", ctx);
       console.log("🚫 Kendaraan ini tercatat sudah di dalam (tag ganda?) -> pintu tetap tutup");
       return reset();
     }
@@ -108,13 +116,13 @@ async function handleRfid(m) {
     const { contract } = getGarageContract();
     const [count, capacity] = await Promise.all([contract.vehicleCount(), contract.capacity()]);
     if (count.gte(capacity)) {
-      await logEvent(m.epc, "DENIED_FULL", `count=${count}/${capacity}`);
+      await logEvent(m.epc, "DENIED_FULL", `count=${count}/${capacity}`, ctx);
       console.log("🚫 Garasi penuh -> pintu tetap tutup");
       return reset();
     }
 
-    await logEvent(m.epc, "ENTRY_APPROVED", v.plate);
-    flow = { type: "entry", epc: m.epc, timer: null };
+    await logEvent(m.epc, "ENTRY_APPROVED", v.plate, ctx);
+    flow = { type: "entry", epc: m.epc, timer: null, ctx };
     state = "WAIT_PRESENCE";
     sendCommand({ action: "open", lights: "on" });
     armTimeout();
@@ -127,30 +135,30 @@ async function handleRfid(m) {
 // ---------------------------------------------------------------------
 // KELUAR: OBD-II (mesin menyala + menuju pintu)
 // ---------------------------------------------------------------------
-async function handleObd(m) {
+async function handleObd(m, ctx) {
   if (!m.engineOn || !m.movingToDoor) return;
   if (state !== "IDLE") return console.log("⏳ Gateway sibuk, OBD diabaikan");
   state = "VALIDATING";
   try {
     const v = byVin(m.vin);
     if (!v) {
-      await logEvent(m.vin, "DENIED_EXIT", "vin-not-in-database");
+      await logEvent(m.vin, "DENIED_EXIT", "vin-not-in-database", ctx);
       console.log("🚫 VIN tidak dikenal -> keluar ditolak");
       return reset();
     }
     if (!inside.has(v.epc)) {
-      await logEvent(v.epc, "DENIED_EXIT", "not-inside-per-records");
+      await logEvent(v.epc, "DENIED_EXIT", "not-inside-per-records", ctx);
       console.log("🚫 ID tidak cocok dengan kendaraan di dalam -> keluar ditolak");
       return reset();
     }
     if (!m.outsideClear) {
-      await logEvent(v.epc, "DENIED_EXIT", "outside-not-clear");
+      await logEvent(v.epc, "DENIED_EXIT", "outside-not-clear", ctx);
       console.log("🚫 Area luar tidak aman -> keluar ditolak");
       return reset();
     }
 
-    await logEvent(v.epc, "EXIT_APPROVED", v.plate);
-    flow = { type: "exit", epc: v.epc, timer: null };
+    await logEvent(v.epc, "EXIT_APPROVED", v.plate, ctx);
+    flow = { type: "exit", epc: v.epc, timer: null, ctx };
     state = "WAIT_PRESENCE";
     sendCommand({ action: "open", lights: "on" });
     armTimeout();
@@ -173,7 +181,7 @@ function handlePresence(m) {
 }
 
 // Pintu sudah tertutup -> catat ENTRY/EXIT (jumlah kendaraan berubah di kontrak)
-async function handleActuator(m) {
+async function handleActuator(m, ctx) {
   if (state !== "WAIT_CLOSED" || !flow) return;
   if (m.event !== "door-closed") return;
 
@@ -183,10 +191,10 @@ async function handleActuator(m) {
   try {
     const detail = `door=closed;lights=${m.lights}`;
     if (f.type === "entry") {
-      await logEvent(f.epc, "ENTRY", detail);
+      await logEvent(f.epc, "ENTRY", detail, ctx);
       inside.set(f.epc, Math.floor(Date.now() / 1000));
     } else {
-      await logEvent(f.epc, "EXIT", detail);
+      await logEvent(f.epc, "EXIT", detail, ctx);
       inside.delete(f.epc);
     }
     console.log(`✅ ${f.type === "entry" ? "Masuk" : "Keluar"} selesai. Di dalam sekarang: ${inside.size}`);
@@ -222,16 +230,19 @@ async function main() {
   });
 
   client.on("message", (topic, message) => {
+    const raw = message.toString();
     let m;
     try {
-      m = JSON.parse(message.toString());
+      m = JSON.parse(raw);
     } catch {
-      return console.error("❌ Payload bukan JSON valid:", message.toString());
+      return console.error("❌ Payload bukan JSON valid:", raw);
     }
-    if (topic === T.rfid) handleRfid(m);
-    else if (topic === T.obd) handleObd(m);
+    // SHA-256 dihitung dari teks pesan persis seperti diterima (sebelum diolah)
+    const ctx = { raw, topic, hash: sha256Hex(raw) };
+    if (topic === T.rfid) handleRfid(m, ctx);
+    else if (topic === T.obd) handleObd(m, ctx);
     else if (topic === T.presence) handlePresence(m);
-    else if (topic === T.actuator) handleActuator(m);
+    else if (topic === T.actuator) handleActuator(m, ctx);
   });
 
   client.on("reconnect", () => console.log("🔄 Reconnecting to broker..."));
